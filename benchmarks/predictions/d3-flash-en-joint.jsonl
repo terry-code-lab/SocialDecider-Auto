@@ -1,0 +1,1489 @@
+{"id":"sda_9963d906a1ce134f7efb371b","labels":{"taxonomy_quality":"Other Quality Evaluations"}}
+{"id":"sda_1862abb454a403ae953ee326","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_3bbf4bf08a3fc4dc3072b73d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b9f33fac5d0ed09c74f5be78","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_2a859bf3fa14af77607dbd78","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_84bae894788f9fc3ed6f9df7","labels":{"taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_a5652d32b9e3ccdda7842dde","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_cfd236d6751ed03ef3e47514","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_9dfc8b137273f610244f6fca","labels":{"taxonomy_top_level":"Stock Price & Capital"}}
+{"id":"sda_e51d4124299d8ab2ffd2907d","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_b54f3ae4f3c1515cefb6e020","labels":{"object_selection":"Voyah Taishan X8"}}
+{"id":"sda_39fa9f37827b9484864e516e","labels":{"taxonomy_technology":"Unapplied Technology"}}
+{"id":"sda_ae7f2d63c62d602503155a22","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ca4074f20a19ab7d1f86f543","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e52e4db249d304390341bc07","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_46e31e17e911d142fa1fc6c8","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_cb78861c86c249f98233a58a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_4bdfea661181f985f48871eb","labels":{"object_selection":"BYD"}}
+{"id":"sda_ae32ca564f4361d0a03d3e88","labels":{"taxonomy_quality":"Suspension"}}
+{"id":"sda_f20acb96a8d49a4e19ee65d9","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_c77bbe68760df201fe1d5861","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_14256ec75bc83ef860100e34","labels":{"taxonomy_quality":"Powertrain"}}
+{"id":"sda_d96d86c1d4c1a5778a634601","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_d6934212b5b4869b045a9193","labels":{"object_selection":"Land Rover Defender"}}
+{"id":"sda_355472821299fa061dedf130","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b52d29c4a33aa49d22cd50e0","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_de0b02bfd4991b9f26f864b5","labels":{"object_selection":"Tiggo 5x"}}
+{"id":"sda_4c81f6908d6339b88573aae1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_faaf9be2bc943cc73f60c085","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_cfc2c39d9a976868d9c2a484","labels":{"object_selection":"Arrizo 8"}}
+{"id":"sda_d933c3519ffd1f34ab1e5e83","labels":{"taxonomy_top_level":"Product Sales","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_c87a5c1bc66c9dca60132eef","labels":{"taxonomy_aftermarket":"Value Depreciation"}}
+{"id":"sda_ad72416603a433247867ebdd","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_a4a186e2156fd49c439dcf39","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b60e92d957e2ff5c9fba42f2","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_65a46f78efc9faf799c2f72d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_38189d00d2c0fcdf25b8fed1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_c5af8385a32245dcf4a78a00","labels":{"object_selection":"BYD"}}
+{"id":"sda_cc4705ef0f93194ff1c61439","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_6d52304ccf33ba3e741f6976","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_82109eb846059e457bc5bcbc","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_6ca17d0effedbec501c93a1f","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_0264f2fe57f0d7b3c1138869","labels":{"object_selection":"Zeekr"}}
+{"id":"sda_369e5bbfab63ab11e9c40266","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_fe80d2384b1732312d52d397","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Executive remarks"}}
+{"id":"sda_e6b3b7743517071631f97c93","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b1fe623adfb10ba2c32ba912","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_d21d90eaad70f93a2eec2c73","labels":{"object_selection":"Yuan UP"}}
+{"id":"sda_0d9d5d434fece72141cab8d6","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_90737807f283731703a927e5","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_43bdb507285e48c4e50d8cbe","labels":{"object_selection":"Arrizo 8"}}
+{"id":"sda_61cb472c5799c1b71c884221","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_2ba21fb309876ca1fa444036","labels":{"object_selection":"Changan Lumin"}}
+{"id":"sda_9ed26c57cd3abea7b6d7c1e4","labels":{"taxonomy_top_level":"Other","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7c37c798160dc29547f58465","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_9a6b0e8e1e88632c8ba46819","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_3d587c571c91a2555792861e","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_5ca38e164bb76cddfe51ff37","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7bfaf93cb5f779c77f8222a4","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_1f5c94e5cc06c5765c7159c2","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_e93f1484d338691d8dcaec42","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_b500f3b36b7a3cb92ab913c8","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_03b5af7507c70ad7748894b9","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_6e7e0e44423e67c4f83e7411","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_c555272eb9ac52d0f444fa35","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8fba7a9d0e1e20d51696d3fd","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ec5c36aa29639f878f850c5d","labels":{"taxonomy_negative_severity":"Level 3 negative"}}
+{"id":"sda_e411fbd6253826ecc1f7de0d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e458b04000162ce540f5a906","labels":{"object_selection":"MONA L05","sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_9ac5d96e9568804c102cd5a6","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7c9972d69623f45643cfdefc","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_92e60fe12886e30d27061f8b","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_85f75edf0c1684abe825e6e4","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e37c7ea9ecdcb4ee18a58bd6","labels":{"object_selection":"Maextro"}}
+{"id":"sda_60d69e3156dcb4a7143720e5","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_8d76aca564bdcf13b2b4dc4c","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_3e5e6bf956e26269906376cc","labels":{"taxonomy_top_level":"Executive Changes","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f657d6a03e8410ff872f1fa6","labels":{"taxonomy_top_level":"Executive remarks","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e0c37304adf79798b4b97c8f","labels":{"taxonomy_technology":"Unapplied Technology"}}
+{"id":"sda_501a39a0e25e55b4ae4f9e88","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_4d1ed36b77d1847743546dfa","labels":{"object_selection":"Changan UNI-Z"}}
+{"id":"sda_11222abe4df6b47112576c41","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_5fc531b0ad805c1e275df8ec","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e84c52eedf82279ce188acd4","labels":{"taxonomy_new_vehicle":"New model presale"}}
+{"id":"sda_72cd4982d91063537161d31a","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_c5816a1776b0d89c0736bdcd","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_652c88b09fb9da9ce30d7980","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_cc84722416fe46b61e8c61b9","labels":{"taxonomy_top_level":"Brand Campaign","object_selection":"BYD"}}
+{"id":"sda_31f4697bd51f1ca5d82b2423","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_031892a7cc0397f7b84938c4","labels":{"taxonomy_quality":"Other Quality Evaluations"}}
+{"id":"sda_ce1a08dad1803661318ded29","labels":{"taxonomy_top_level":"Stock Price & Capital"}}
+{"id":"sda_aa7a8d5b42c6aa776f3d6a11","labels":{"object_selection":"Chery Automobile"}}
+{"id":"sda_1d9cadf0083c84c18932c77a","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_55d43f7c61ac52fbd8cc2eb7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b165a61f372a6fc549d2e354","labels":{"object_selection":"Sealion 06 DM-i"}}
+{"id":"sda_240d18a67a6cca2a03c4eb16","labels":{"taxonomy_quality":"Other Quality Evaluations"}}
+{"id":"sda_2d05e179c5f3cb114ae88db3","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b33626c690e01a99882f4937","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_5c8c7530efbea973af4486fe","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0deb527b2f0ff1e6c527cfcb","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_023e21f3e6dde1df46e30b03","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e72461eaa4ee9ae594107921","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_b5fd61aca371882a57a21ae6","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a48d898c9b1405555ea466c8","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e735870845b4d25bde63d9d2","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_7204d6febadaa1918cfe2c9c","labels":{"taxonomy_top_level":"New Car Teaser & Reveal","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_6d49b571b8d02216c0701787","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_858d1e6e8795396b2e7189d2","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_6cfda2113ef407aad7b0eb17","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_05536cdc492f47117831ed43","labels":{"object_selection":"Haval H9"}}
+{"id":"sda_c782f91b7890617f68f02775","labels":{"taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_e19f1befe39dd7ee3fd0b45e","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_f7d744a1a360627066706a7b","labels":{"taxonomy_quality":"Other Quality Evaluations"}}
+{"id":"sda_421a31791bbb24be859dad48","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b244da1e41d38fb4c25b0e15","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_aeeaa64fc2a0c5e0bc1b1fca","labels":{"object_selection":"AITO M9"}}
+{"id":"sda_a5abd57e201d05247023daeb","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_984a0c796110ae05d50dac87","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b7d261a4f899dfbb44fd9610","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7b7be7f7a1275c30eca70dc9","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_ea177c94c17fb3f952bbca38","labels":{"object_selection":"Datang"}}
+{"id":"sda_f062b0e4d7663aa170f030b3","labels":{"taxonomy_new_vehicle":"New Product Launch Event"}}
+{"id":"sda_12a1f309e610ad1885d2ff94","labels":{"object_selection":"Ruiqi"}}
+{"id":"sda_9a5ff2747b5f4b31ff8132d9","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_51f918b8ecac3278b35b7820","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_6beb79de387be2d006fb8e2a","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_b614ea15b5159a6dfd829d3a","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_1e30ccf1a85261dd0bf5fa5e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6760e6c217e9b46f85f27d08","labels":{"object_selection":"Tiggo 9"}}
+{"id":"sda_a047785408afd9b7afb29615","labels":{"taxonomy_top_level":"Corporate Strategic Partnership","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_571f68fe1d0820bbdf711506","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_d80ac36f1133ad5cca650420","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_580b273e26c690c9d23b597f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0a4c0e432711c98ce0cbcc45","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_99ce0a9f8182dd65ce241afd","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ae58088c3da68d3fc181a92a","labels":{"object_selection":"Lynk & Co 20"}}
+{"id":"sda_3d159c3662b12f597f126cc7","labels":{"taxonomy_top_level":"Executive remarks"}}
+{"id":"sda_47b4f351b3ef0630f640a7e9","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_055a086d0ebf0f98611379cf","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_fc35ba740285c3ed184b901d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ff4f9ceebc860d21b865d696","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_97167e151d97d25ec2604718","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_7dfcb57c3fc0d96b598331ca","labels":{"object_selection":"Changan Qiyuan A06"}}
+{"id":"sda_7bf689edd84bd2bea1a84c4a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Other"}}
+{"id":"sda_e1bed8590a0e45f3dd5ee24f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_466ecf31af0bce4462bc50f2","labels":{"object_selection":"BYD Seagull"}}
+{"id":"sda_c7de380d6493ca419b1c14ba","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_59a546d2827631cdf7a1e911","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_02d87f415ac76ec64f60b09c","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_f552784379f8d4e0f1f31935","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_6296691ad8996534e72e1312","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_cf55b438a4e56885b8fd744f","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_382061ea67050f365adc977d","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_0321aa476035f091eb6558bc","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6ec94bf57248506182e2f081","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_18e10fdd5b0ef5b7b3e0fdb5","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_4f4b743e2b938d334b86613a","labels":{"object_selection":"BYD"}}
+{"id":"sda_0ed410293cb21e6f2e9aaee6","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b2dea2f6d3c3a5dc47edf222","labels":{"object_selection":"Voyah"}}
+{"id":"sda_81377a49e33f423e2a8e684c","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e188a7720e33304ce2b0e107","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_b3fc38d1b6dacb399e7e1e0d","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_8caadcc368ab8e84c9c00208","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f5d52b0196d241699b83c1f6","labels":{"taxonomy_quality":"Electric Drive System (Battery, Motor, Electronic Control)"}}
+{"id":"sda_eb06d43eb18fd96b6745e4c7","labels":{"taxonomy_top_level":"Brand Campaign","object_selection":"BYD"}}
+{"id":"sda_c03267e8600c6c059c8a5a13","labels":{"object_selection":"ORA 7"}}
+{"id":"sda_4b17e0cab1c28300d9337aa9","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_eec78e0ce6e90a73b188b2bf","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_53de5c4fc836e8910f0ce315","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_ae769d74cdc07b980351b4b5","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e66fea9f8c9bc3d5523e8664","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_d087edf0d39b945ec642104a","labels":{"taxonomy_honors":"Brand Honors"}}
+{"id":"sda_422c3907aac5b8a012b8e5df","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_9f1305b446daa4485f397f3a","labels":{"taxonomy_top_level":"Industry Policy"}}
+{"id":"sda_2d5afdfc9ca7dc62f49c33a3","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_0fba201f26d98138f979859b","labels":{"object_selection":"Tiggo 9"}}
+{"id":"sda_e2a146021c4630aff6df30e6","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_7ec48b2bab637ae47823d507","labels":{"taxonomy_top_level":"Stock Price & Capital"}}
+{"id":"sda_f179b64f04f8cf2c26c71363","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_e717bb05dac6c6497abaa3a1","labels":{"object_selection":"Datang"}}
+{"id":"sda_92581e2c864ffe1917936f08","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_eea0bd34fb0fa5bc93afe72d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9c7dc5f1ca1ddcdcb45b622c","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_62e5ee94ba5d4add5e3c4a3b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7c8132c6a13bf122ea678ed4","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_082e81eeba381a3adf635c64","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_bec17c57c7de62fe0fb25d34","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_681ca3e7a0ee72d6c14bcb19","labels":{"object_selection":"Fang Cheng Bao"}}
+{"id":"sda_9c2fa383051ac56ce898e918","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_63f37599f54c2b9b745a8655","labels":{"taxonomy_top_level":"Industry Policy","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f699acf8a3b43769fd8c52f7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"Haval H9"}}
+{"id":"sda_9ca3fa1599012b426d8bbc62","labels":{"object_selection":"Changan Qiyuan Q07"}}
+{"id":"sda_e479b191fddd871566a133dc","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_39571625a15b44a9b32b4e0b","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_5047e6cfd99f1e78f06fa314","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_bd70d80dad5b5e290c628c5a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_06c38e042aa63d4c2d71b601","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ec48ffe98063cfb2c94a6432","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_5015d41888e54d9ff5c066e2","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_ea1603fac0f641d36f0f7ed3","labels":{"object_selection":"AITO M9"}}
+{"id":"sda_4987596d354be6eedcca630f","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_547c9811ae684dd8b8b0973d","labels":{"object_selection":"Tank","sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_a80be0987b3c6b4bcbff5b4c","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_283fc142d0a182f581ba5da0","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_a6efbbf3c666d6d51e7ce95e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4da339cfcc5544a48e649ebf","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_c3ddce80ca922e21c0c3d42a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4dfdc6a63d9bee9d5a4909b5","labels":{"taxonomy_top_level":"Product Sales","object_selection":"XPeng GX"}}
+{"id":"sda_7823b99617aa9c9dcf523610","labels":{"object_selection":"Voyah Taishan X8"}}
+{"id":"sda_71adc7353f82356752da077d","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a4d4fdcaab51246c1d8e07c4","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_16cb75c27ca7b8388ebe0881","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f79152ea180694a8591b9d63","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_5636ee42f3109e9baf48a4fb","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_c2ce2f51832040f8843a39d4","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_5b36f105fb03314888ac005c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_809f23e62221c7e06f8d9cf7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e30451d99cf8f8131c5bdb79","labels":{"object_selection":"Fulwin T11"}}
+{"id":"sda_345c75d9b50ee13f8ca4a58c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_82dd8b82364f6ead63f482ab","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_0300ddd7538dbf49a842c300","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_1c48493dfab2a1ba024f867a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8d7d01dc32ff5f282a493416","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_c5dd72ef6eab9b4f0a3c94e6","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9994321f4d42e2004c233bc9","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_8e8de73a7e2e904e47d1de25","labels":{"taxonomy_top_level":"Product comparison","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e1dfaa0e4f9a4ebfb28d98c1","labels":{"object_selection":"Jetour Traveler 7"}}
+{"id":"sda_8387bea87a395eec06467e09","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_981d27e6a7a85a485ea107ea","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_116ab1733759336a7e27b3e5","labels":{"object_selection":"Onvo"}}
+{"id":"sda_45ad82b80560d12fd8773545","labels":{"taxonomy_top_level":"Brand Campaign","object_selection":"BYD"}}
+{"id":"sda_fc1f5779e424146238980176","labels":{"taxonomy_quality":"Electric Drive System (Battery, Motor, Electronic Control)"}}
+{"id":"sda_fb6172373fb3d6f881cfbac7","labels":{"object_selection":"Galaxy Warship 700"}}
+{"id":"sda_f3d5bed4fb0d0cd7f3dfb6b7","labels":{"taxonomy_top_level":"Product comparison","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_10fe898d71866c6479cd9026","labels":{"object_selection":"AITO"}}
+{"id":"sda_3d3747b9056089eb9e2ce96e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_824931cc2e8a94675cdac9e0","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion","object_selection":"GWM H10"}}
+{"id":"sda_a8cd1cf589376ace0bcfbcee","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_5c3c54c634af8745e63ada0d","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_cbc91460f320c09a4a93215a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ccdab6c11b3c3ca757a8000e","labels":{"object_selection":"XPeng G9L"}}
+{"id":"sda_67af0ce96f3d823bca3c494a","labels":{"object_selection":"Tank 700","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_aedf15dcb94bdc05f6a5b73b","labels":{"object_selection":"BYD"}}
+{"id":"sda_4f57cae6fab128b5579400ad","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_3a3d1075747c6fbbd064b7c6","labels":{"taxonomy_new_vehicle":"New model presale"}}
+{"id":"sda_a07669a90d3a1aa19c5956d4","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_15d9e14977096d8306bb9c20","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_6dc4f45283e08dd0d2b77c27","labels":{"taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_070c6b171de6aaefc6b5dcfa","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e33bf17a257fc256f2d8273a","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_bbf48dd0b82fd5566ddc0215","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_cf55226925143bc90af7de6f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e4e5bccc0d72acb83feeb913","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_fa11eb8880b20aaea6128538","labels":{"object_selection":"Luxeed"}}
+{"id":"sda_452a44a59a95bf265929d73e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_439ef262a5f68519b7a505ae","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_c7e0558662ebca673310b0e6","labels":{"object_selection":"Seal 05 DM-i"}}
+{"id":"sda_4aeb2a3ffa9b9e8eb43efb9f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7f1cee74a667611b60201228","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_49528f72738f924afe06a5fb","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_b8ba2c1aec416a233fc7e5b8","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_dd1344a1a18ef0a9d77a30a5","labels":{"taxonomy_top_level":"Other","sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0b30b8bd01b785bb66cf65c1","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_c3a4b07aa98081729a9e00aa","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b77668d91e52973e1d06fc16","labels":{"object_selection":"Fang Cheng Bao"}}
+{"id":"sda_dc1d275b72af3ae58a11bca4","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_7350b5f9bbaa7311d7863410","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_46de7b06a0763b857ec24fd3","labels":{"object_selection":"Song L EV"}}
+{"id":"sda_bc729859f56ddf2163e88fb5","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_33d099971c1760d62b2f4f06","labels":{"taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_c7ec0216f8f306d73d9e9984","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_85d225b0e3741c878d28bb3e","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_c90c3424b9ec4551b6100ec0","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_222bc75e36c578fab28f93bf","labels":{"object_selection":"Xingrui"}}
+{"id":"sda_ed9f2bd517396e60eb2aa953","labels":{"taxonomy_campaign":"User operations/fan activities"}}
+{"id":"sda_fbf70880c058c2e1a61d4792","labels":{"taxonomy_top_level":"Aftermarket-Related","object_selection":"Haval Menglong","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_39c42234d093e94e1b7a8c01","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_860fb74890e48c3f19855523","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_adc2dbe9ee081f6f60c3e06f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7a9d2b0cd5b540c1b527edbf","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_463f64278108170a41945e05","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_a1a211ab4c3d8c251a04e614","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a874ba295a05616382337e36","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_02954bbcc77751af9065988b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_453bfaf9f791a0e94e07d27b","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_ee92e1b5b9000adb57376f73","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_9af65bab64561d43cb3bd422","labels":{"taxonomy_top_level":"Corporate Sales","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_383fef1976c9f0f0304531dd","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_44a659bd2a7423db7985b166","labels":{"object_selection":"Pengcheng N90 Max"}}
+{"id":"sda_097493fffc768974ea7b61bb","labels":{"taxonomy_new_vehicle":"Other New Product Information"}}
+{"id":"sda_1bdf350f57b53f7069468abf","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_e71700b08c416162b0d72a4c","labels":{"taxonomy_top_level":"Awards & Honors","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_336a96c994075c52ce11fa95","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_12788726fc971b28f409cb68","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_fad129dbf95ffbd57513253e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"Haval Dargo PLUS"}}
+{"id":"sda_a5693303b09068172d32810b","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ba2b6527d496c5fb5ba3a90e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0c3049d7118f91ddd543b3d7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_423b5e73208c0be4c8fbec3e","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_a4253fee86080713014917d4","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_bd20905d7ed32a8316f84e3d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_4fe6e677642290550c65d3d2","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_ac97417487616a9bd210969a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Partner Updates"}}
+{"id":"sda_62f0d6a573b1926faf84fe02","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_4162c8295997c7186fcec47c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_61b3743b29bac20cf773ff64","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_9e180e32ff042e38d1641d6e","labels":{"taxonomy_top_level":"Brand Campaign","object_selection":"BYD"}}
+{"id":"sda_e0ddba159344115b033f1f6a","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_116c0b5ed328e217aa7f625a","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_55aa2311ec446f0f178cebb6","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_1ab9359f6661fc9072595e0a","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_b0db22ed6d340621a880d457","labels":{"object_selection":"Yuan PLUS"}}
+{"id":"sda_4c45a30b01ea37244b75cf77","labels":{"object_selection":"Tiggo 8"}}
+{"id":"sda_242e8425435c98c4bb9178b7","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_04decfc1cfc1d7c932c3b5fd","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_55a5d5350fd7d5646a303672","labels":{"object_selection":"Chery Fengyun T9"}}
+{"id":"sda_9135b4e3d99d57096a5465a9","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a1a589791a9f14d93732a7a8","labels":{"object_selection":"Changan UNI-V"}}
+{"id":"sda_83e44ce2ffc0b235fec532a8","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_89bf9ba69b6f7dfa90706bf3","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_3bca5d390a987afe034a7538","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_d969011ebd2e2532f97c0c57","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_846138e21104dc92d06a57c2","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_8a9748aa57bbf36f6180fc57","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_326645e8ff69b986f7e7fe0d","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_2613b3d92367091f38a804f0","labels":{"object_selection":"AITO M6"}}
+{"id":"sda_7795e941193de6f4b3917d84","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0eebb3723037d8df16b1085e","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ef60cf69ef34e01536b47893","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_fe4a9446f334ae9421db555f","labels":{"object_selection":"Fang Cheng Bao"}}
+{"id":"sda_0c57e57c0ce14ecf52d80907","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b3f02176327cb4be8ced29d4","labels":{"object_selection":"Haval H6"}}
+{"id":"sda_66227a7d95e36d2656139936","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_7bbe697e1f6206502d2f4a70","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_6903aab57d2a88748620efbd","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_e447f589149b3bb8247f4ef7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a5d48d0e8641f7f4b6e4a7dc","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_50d0e91338cad96cec70048f","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_672e3da4c0518d5ac25e4196","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4d205c994ee1ee04437ba25e","labels":{"object_selection":"Leapmotor lafa5"}}
+{"id":"sda_9e27648378ffac5accfd76e7","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_4afb8c1c167773e9bf3f865a","labels":{"taxonomy_quality":"Other Quality Evaluations"}}
+{"id":"sda_20a96719567d2c767989bd1a","labels":{"taxonomy_top_level":"Key sub-brand updates","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_37cff85692da2fb5304a867d","labels":{"taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_1bb4f86d5442dd236b55fea0","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"Haval H6L"}}
+{"id":"sda_b1bc375b56967b434897f220","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e094003fb3597178b526b46a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4cbb5512e470998d637cd29d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_3cd9f1be4dda6e66b06f6ac8","labels":{"object_selection":"Xingrui"}}
+{"id":"sda_fc68dff3dec0271a799224b5","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_22c6e01abe73b75628ffc70c","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_a0a5948e98402a6fb5ca7cca","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_d785bd7f904f2cbd3bed2dc9","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_93bd69de7c23f99f41bbd948","labels":{"object_selection":"Xingyue L"}}
+{"id":"sda_90b45571004342f6663e4bb5","labels":{"object_selection":"Dahan"}}
+{"id":"sda_9fdd7778be8ce3f21810b9aa","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f05f5743e3b0b0ee9827d015","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_37ad2006f169240075854279","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f12b5f23879e6c10d0cbc0fe","labels":{"object_selection":"Arrizo 5"}}
+{"id":"sda_ce4984195b3aa750c7ba9c92","labels":{"taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_693ca35488f325fbd13974a9","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_88fd3763414b5b1713b9594a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_99b1ef846afc40b8acb9b553","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a8f6c072fd37a465f767f5c4","labels":{"object_selection":"Galaxy A7"}}
+{"id":"sda_61cb75b49309564746f65758","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6652ff69e738482744f48944","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_609ba5bb67ad4f4c3f8042c4","labels":{"taxonomy_top_level":"Key sub-brand updates","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_3a561489cddd1f6a6b0f30d0","labels":{"object_selection":"Fengyun T9L"}}
+{"id":"sda_0a4b87aee9a35c5dd036caa9","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_491b1c7ea5bd48dc86a25c7c","labels":{"object_selection":"NIO"}}
+{"id":"sda_76003550a3430fe7a352604a","labels":{"taxonomy_negative_severity":"Secondary Negative"}}
+{"id":"sda_65701f7da1873d0fd982ae17","labels":{"object_selection":"Yuan UP"}}
+{"id":"sda_0d5e91c78293e992ad4a131b","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_834258a3d6704bb0bde13304","labels":{"object_selection":"Jetour Shanhai L7"}}
+{"id":"sda_9771364f7fab977ba3dd5e2a","labels":{"object_selection":"Ti 7"}}
+{"id":"sda_7b847aecbb979cc05165b9f4","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_75c292b472c20b98cf2bd95c","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_5ebfb82dedd410c256936327","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_36a31204e49e9a68010ade00","labels":{"object_selection":"Deepal S07"}}
+{"id":"sda_c688018de5125230884298bd","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"Tank 300"}}
+{"id":"sda_df99cedd5b8438f30930040f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_08b0f42597d767943ea4d742","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_154bc9f2bd64479c780c5811","labels":{"taxonomy_top_level":"Product & Service Reviews","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_1971130085335b7a21e01919","labels":{"object_selection":"Tiggo 7"}}
+{"id":"sda_a43bd9caee3344e19c5f1a26","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_354d3c927b824ddcfe2f94c5","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_faaa2b85821c121905c25b05","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_2ef588f97c37200c12626b1b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b0d9b554118b403ca7069309","labels":{"taxonomy_top_level":"Employee Development & Benefits","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_996821459724ab213fb50864","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_a12cf624d2a9e10a869a076e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_cb8a3279d2ac053943d3c7db","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_e95f625e00e5a8b2dd092d8c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2e6ee1268cfb7681bf079aa2","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_94a2eb032d0954015628070a","labels":{"taxonomy_technology":"Applied Technology"}}
+{"id":"sda_8679f326f0d9e06b5f232109","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b38b8a1f0dc9f64b8f8fe5b2","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_42b5564b6a64a67b4a0156fc","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a1a72c2e04071a69739f2a21","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7829d50a45389df573f7ba9c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_060b77aded74c508f6dce1fe","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_3eb543c6256780f6399563e0","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_014db633a1ec726a237d85d5","labels":{"taxonomy_top_level":"Brand Campaign","object_selection":"BYD"}}
+{"id":"sda_466bc98dcc5cfeca1a939cdd","labels":{"sentiment_four_way":"Negative information about monitored entity","taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_e326cadcd4296d2cd64327c1","labels":{"taxonomy_quality":"Exterior & Interior"}}
+{"id":"sda_4a85bdc6839b0e88dfbcf7e4","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_cbe34f72ff7b1b90fef29a1d","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_78c0521ba0be22957b95d60e","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_015033de4a2e5b51d70ad465","labels":{"taxonomy_quality":"Exterior & Interior"}}
+{"id":"sda_5fa4fa11dbf8ec7a3ca8a79f","labels":{"taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_7ac202bfb0e1e1e752efbdd4","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6fb5eacafe1ac26c9e91ad99","labels":{"object_selection":"Zeekr"}}
+{"id":"sda_fb0e6ce6bdfaea025396046e","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_cf81429a90d5b249af2f6086","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_7942398dcd86eb3ab753094e","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_98dfcdeccc4ed52fa24026b6","labels":{"taxonomy_quality":"Exterior & Interior"}}
+{"id":"sda_7643002c6a40ea626b65cb1c","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_eddbf8b2c4e1293e2ae39ae2","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ad21084fd30fb07db5074be2","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6973682c4b8803968e751f8b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_927481427e5fffb35f871402","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9bf3af9379b4999f33e615b5","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_de4fd44d6671b4dc4f6885e0","labels":{"taxonomy_new_vehicle":"New Product Launch Event"}}
+{"id":"sda_5a0db584ed770cedb6a15a87","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_5d7b73483f5b8a9e05693ffd","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a2578e8eac78648abe3a30eb","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_e9608f9d1b3872f0cbe6dd65","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_72797c3e1514772adb3f3d5f","labels":{"object_selection":"Yuan UP"}}
+{"id":"sda_642b687b2bf2e7ddb5bf202e","labels":{"object_selection":"Ti 7"}}
+{"id":"sda_d91b36dd005befe7c82c9a1c","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_97df7e6c6ffdec36856e6221","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_d6cb40c87edb9a590908f6c2","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_6bd4ea33883b565bccc12225","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e9fd548f840249871c907b72","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_d4e5e496575f7062c95b0124","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_2dc682b68fcc1c034e6f9be7","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_0a1fc7b00fb64f35b21e7646","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_b17af4b97be50050a4e50277","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_844860566cc7c1af38d79529","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_d2c692525a06eba9e2e19856","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_82ff0d570f96ea61f67ed28f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_060c7bfa1902ed95fd50a064","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_d63bdb719cba0f26e8d86d8a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_26575c317467d64a2a7c9419","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"WEY Gaoshan","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_0b1ac9e67ff1cb5bc0732b47","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a725cb66cac1ad72c754d6e1","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_ad6e260916957240dbbdf4b2","labels":{"object_selection":"Oushan X7"}}
+{"id":"sda_fd6885d8415cff71230c3ce1","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_82b6f25ce9b441730b28a944","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_9e4c3c6c2f115ea5f893d48e","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_4f245e3d329e1ed81bdca043","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_7b1a713eb37ecb92e75b4744","labels":{"object_selection":"BYD Dynasty"}}
+{"id":"sda_aceb44ef62574f2e03508ecd","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_1752c3a77f95fa61d4d5996c","labels":{"taxonomy_quality":"Exterior & Interior"}}
+{"id":"sda_d5138197a86afab40bea4a08","labels":{"object_selection":"Ti 7"}}
+{"id":"sda_ce9f31fdfdeccdbc7da71fbb","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_5cecf817d5b9a6ef2905854f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_531c0684fb2f555825ec21cc","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_83802b826d561a98e1b7c9c1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a0ae3846ef65101bc9bc440e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4e3d4006f6fe8049f41399d2","labels":{"object_selection":"Fang Cheng Bao"}}
+{"id":"sda_0c47e0c843170d0c1aaed202","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_e85f1396d555da21df89dff1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_58630dcc1c847cd3c26fa676","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_2a835a3f54174d739906dfdc","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_27a2b814dca3a7f0676329d3","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_6af0af3cb31a34db34eda8a6","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b8760807ced0c5bbbcbb62c8","labels":{"object_selection":"Zeekr 001"}}
+{"id":"sda_7122d2ff82ff3a36a143bd1f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Corporate Strategic Partnership"}}
+{"id":"sda_1a6f4b5d84260581706b2b47","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_19dd47a175336b2bce5987d4","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_db9bb108023c606aa03c036c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7f685eab17190aedf928cab1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8f63b08c8b2f85d09e32f70f","labels":{"taxonomy_top_level":"Other","sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_5a1f435109a932f83e1d9193","labels":{"object_selection":"Seal 08"}}
+{"id":"sda_e1ffe6591fbebbedfff9300c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_fdbf342ce0bbd2f323255798","labels":{"object_selection":"Fangcheng S"}}
+{"id":"sda_1fa900499ffb6e32a4dff596","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9149fa1be13d221bda7955a1","labels":{"taxonomy_top_level":"Other","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_9aca051352ea74430efd0377","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"General Product Information","object_selection":"Shangjie Z7"}}
+{"id":"sda_806c2c5a24af76fdfc8e04dc","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_693f9347a29e15c705560e50","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_0a289d092c468e6183ef51d5","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_62a0b409e937ba636935a72a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a1d7b0b091602d7179e977df","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_9e491f3f98ca4dbfa5ecf35d","labels":{"object_selection":"AITO"}}
+{"id":"sda_d0e9ab4c5806cd90937b7e49","labels":{"object_selection":"Changan Qiyuan Q07"}}
+{"id":"sda_8268fcc5dc45fdb852cd3c75","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e2f0566f348d89c8187a2676","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_b14698de3e7ebc1a75e22a8b","labels":{"object_selection":"Haval Dargo"}}
+{"id":"sda_6e7a16ae6fb90fcc408d1271","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_7661ced9803a84c9a5998901","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_2a68f232a52998c934ca8570","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_5d6772b8a237fb0486758f1e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0aef658bc1fc1e4111d5c9ce","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_273e2c56faaca9bbca042bcf","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_d352188b495050b25b30febc","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2a104e868e0a53dbc0c27397","labels":{"taxonomy_top_level":"Stock Price & Capital"}}
+{"id":"sda_7e17ce0cfce944bd0fafe107","labels":{"object_selection":"Sealion 05 DM-i"}}
+{"id":"sda_dfd20a72c57bfd2521b6759e","labels":{"object_selection":"Voyah Passion S"}}
+{"id":"sda_fe090bdbebba032deb14751f","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a45aa198d84e5505b60a350f","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_9905e53e026a1db48fb1ae5a","labels":{"object_selection":"Yijing X9"}}
+{"id":"sda_8c766c9dbaba125fbeaca489","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_dae85bb6b2ab1bde8e1e6e0f","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_b8a762fb44872176d5bc8d3e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_548b7bed212ff4ceabe00adc","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Employee Development & Benefits"}}
+{"id":"sda_292cfab4dd595043a1889bfa","labels":{"taxonomy_top_level":"Product Planning"}}
+{"id":"sda_c285ec31478975d41361ca52","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_aa3dc8b3d8ab0f64c565d09e","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_cfa2b125ea3aefc4dc7a4ff8","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_909bf091ddac2f71a0f18732","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a45afd8dce9cbfdab1b8e1c9","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"Tank 500","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_78b43804fa43cf1601e58836","labels":{"taxonomy_comparison":"Marketing Takedown Comparisons"}}
+{"id":"sda_c34a28763de612cce88978ea","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_37fc704f7b8bd1bcbad22d0d","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_1f2edad6edcf625e26f57330","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_dc204d879f0ab449f55c5c7a","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_051e5fa276ff1aa757471f26","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8b96742659fee9b3179a2369","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_6d627dfed310785f224f1a55","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_6bd0fcc4366a7d19000cd6fd","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_8d51af492d16cbb40d42221e","labels":{"object_selection":"Pengcheng N90 Max"}}
+{"id":"sda_e45d218b57297780484a1c6b","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_41abee77c4a7005ed7fab018","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_cfe6ce310a10ace4de01eb03","labels":{"taxonomy_campaign":"User operations/fan activities"}}
+{"id":"sda_1e28a5a784981f00725b3180","labels":{"taxonomy_top_level":"Product & Service Reviews"}}
+{"id":"sda_1485c7f7d28093d7df2cfbaf","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_450615b477fdf24c366ca592","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_1bd94f36e7287001a7f7abbf","labels":{"taxonomy_top_level":"Corporate Strategic Partnership","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_79e558523e3a5ec18d47fa86","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_4194ff71be5d5b40b75804b9","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_7ae00baafa18f5c310e155e4","labels":{"taxonomy_top_level":"Related social events"}}
+{"id":"sda_c654a673711c5f173796f290","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0537d242525602c51be8f34c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e01cd81fbec07cc6e2e9d077","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_631a82076c2f814c764ee905","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_d6ef2bf91024d6ec0118af35","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_9a18beac4382f43159cfcf9b","labels":{"object_selection":"Dahan"}}
+{"id":"sda_3479d1229ab0f835cc3e67d8","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_368429214f8da4b47dfb69a6","labels":{"object_selection":"Jetour Traveler"}}
+{"id":"sda_1fd77c736d79a8b922c41f56","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_bda0807148341105a9af7a38","labels":{"object_selection":"NIO"}}
+{"id":"sda_cdeda2000966552d1825a09a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_21fd7c2093123938c82681f9","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6aa7cf2a9635f9d0f44cc07b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_39f4a663c4a3f980dbe3a8a7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a88aa61528214332316fe7df","labels":{"object_selection":"Xingrui"}}
+{"id":"sda_eebf833a7958d22a13086731","labels":{"taxonomy_top_level":"Partner Updates","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_312a27872427ab5a9273e0e7","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_609ab8682651e6b57a5d34d4","labels":{"object_selection":"Xingrui"}}
+{"id":"sda_1463f85631080a3e12fa2d8c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_5fd5e739d6c49457a4ba94f1","labels":{"taxonomy_top_level":"Product Sales"}}
+{"id":"sda_df011b0e1c57c93be24ddccd","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4d183b266def1c35c8730c01","labels":{"taxonomy_quality":"Other Quality Evaluations"}}
+{"id":"sda_a27062661babe50084d85aa1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6ed41460647c39b61454be55","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6337b6662a096586ca67037d","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_c7acdd9010a7508d8499291e","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_36c1dde4488164b89cf536d9","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_d1de1f3eebd8666c31c98dae","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_2e22ddb1199d406df363ed69","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_e5a3c56f7804c5b35d789bc8","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_28276b757dceaae33bb6a261","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_ba7760897930cb4854be664d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4ba5b2b8606bdae4fe541f40","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_24e562a94d44a92b7ba864d5","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_ac1e7dd33922ddfcfb456b58","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_da3ff5f41655cc24e1e2fdda","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a2e82b0dd516b8f3cb98dcd7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"Haval Menglong PHEV"}}
+{"id":"sda_cd2e36b655eb01f1f71e343c","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_aec7f3042eaa5f515b0aeb5b","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_567ca5cf8f75ab0aec1a3376","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a4fe5ee8d8c4958497788608","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_fe1726aa71b91883720d95a9","labels":{"object_selection":"Haval Xiaolong MAX"}}
+{"id":"sda_47311d9deb465fdf3687549c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a11af94d1cfc94a9cd0fb8b1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_1f9ee8c29d0482171ee85442","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_164815d7baaaed7ce8751d0f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_831b020a79f5275ec8a1ed8c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_26f6bffaa6e3ed0734c3455a","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_5cff93f5c6a97f7d20237d0c","labels":{"object_selection":"Changan Qiyuan Q06"}}
+{"id":"sda_be01c1e2b8ac45da88080d87","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_5d5cccba10d9d56ded009559","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_3eedda2b386dd12552baee37","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_d580f43a97f6a6d2a6a2590e","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_3def4ec9567de0794488cd2e","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_47c4ce2e5a24a209eadfd30e","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_51dbbe26d69b8c0e054cbd75","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_064a2508eb702cd228c71f79","labels":{"taxonomy_campaign":"User operations/fan activities"}}
+{"id":"sda_639cd8a50277180eba305442","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ecb236a3f6ad84be56af3e08","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_3e49d10d0b4185b3251b64b7","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_73aaba4e80a86d823b01dcce","labels":{"taxonomy_top_level":"Brand Campaign","object_selection":"BYD"}}
+{"id":"sda_1cb2aed78a6b275e2e3ca538","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_0214919f9824d74d44245d43","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_badb904962940edaf97e1458","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_e77b3e42dcf3765799e21a7d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0c8c486cc2892fb072906b76","labels":{"object_selection":"BJ40 Range Extender"}}
+{"id":"sda_4fa60151f1a47fa672bacc67","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_976cbe72e600c8095c8ca53a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8d05d7a9b9fb2354610f4d9c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a0cd75bba72a6ba3f9e60229","labels":{"taxonomy_campaign":"User operations/fan activities"}}
+{"id":"sda_c0db6ad8daf3040dc586efd9","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_120dbe65440af75b0ebc9d4f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_90ffbc95c7a380ca50384c78","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_2c5a0c41e7894e9be4fc01bb","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_c4f7f790e5af44e024726b97","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_447c614715cd7acfaae60798","labels":{"object_selection":"Li Auto i6"}}
+{"id":"sda_0406b3799fa0e1393a30b639","labels":{"taxonomy_new_vehicle":"New Product Launch Event"}}
+{"id":"sda_57d5f46d709faf12f51704b8","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4daf978debaf82a82e4c7ff9","labels":{"taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_be7ad541ab2c934a2bc06ffa","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_ff37a2d7c77db8d3ae1ae45c","labels":{"object_selection":"Tiggo 8 PRO"}}
+{"id":"sda_ee61ab6d86a2fd09782e2734","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_9fd8862cab9b284ca5f3a26f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_82bdcc4fcd2dc276a2f47ecd","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_e30058af4d1d822ae87876cd","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_add1368eabf172a3d1b1526c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Other"}}
+{"id":"sda_02c84d6aadfc8bf8821a2589","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a1156950fe2abbfc4e0d86c0","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ce32455e60e490d1763552a1","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_c78eb413e96620c69e32264f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_2941cb804740455c62529ce4","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_a2011f9c1efd850e1609b4f1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b70ced8a28ce5b07e0f7fcb2","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_bc5d5ae9de5cde1af5cc49ba","labels":{"taxonomy_new_vehicle":"New Product Launch Event"}}
+{"id":"sda_30a43ecb13ae1a5ff4907c7f","labels":{"taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_d84ca3915f34259d3e05395a","labels":{"taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_68e7fa3dc31ed28068be78e1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a7e38013bbe547bdc432ba02","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_790d1a49f75de63b675a7f05","labels":{"object_selection":"Yangwang U9"}}
+{"id":"sda_cee85ed4bf37c26fc7f23564","labels":{"object_selection":"BYD"}}
+{"id":"sda_e6485ac2ec23acbc7128ed0a","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_faec467db155b9ec47300d35","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ba3c563b8e0d8edc255ca151","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_f60e841fffd09ead8127be9e","labels":{"taxonomy_new_vehicle":"New Product Launch Event"}}
+{"id":"sda_ad19e9abf0a0cd2b6afd8441","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_0cae07de14320e6253a788c9","labels":{"taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_3fb50d69abcf3b894a433777","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_339ecbd7b7e0ecbf37ce138d","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_7020339b42de50e797c4341c","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_32b7f78beb40bc2d6d6c572c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_58351be9f8b6417adb048011","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_f5adaba4fad7b2dcfdff8564","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_d2f68a21a237ff0b4eb985d6","labels":{"object_selection":"Changan Automobile"}}
+{"id":"sda_7f324a2630c2054c08386378","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8c4d1de4bb2ef494649b300d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_85e62bff3dbbb89f2903fd43","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_2a8a3cadc0aa63887277d7ea","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_51bef47e3af49b788eb446f6","labels":{"object_selection":"Boyue L"}}
+{"id":"sda_30b85492ffdac5645ac49047","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_e3d9e7208ad26f33090571f2","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_c29fa0ac9fae7c371b88e8d4","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_d6499195f936487992a77033","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_bdb6869e57fe0f0a320ccf21","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_f8813e5e9782606694d0ef57","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_c0e81105af22e2239c399401","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_cad6fbbd98a6b5688aa04359","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_386fd7574b3470c2c1496a4d","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_450576642e25c80628546e05","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ffb0178f137b422739bd074d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_abff15fb29857a04bb5939d7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_217d1a50991d61046acac003","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Positive Information About Monitored Entity","object_selection":"Deepal S09"}}
+{"id":"sda_845aa31c07621f9ed1a7e39e","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_60ba3842eb3621f7106eacd8","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_b1340ee4f3d4d6be7588d3c5","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_a578b3f6581c1f589c49ccc5","labels":{"object_selection":"Jetour Freedom"}}
+{"id":"sda_9a27563e1af5fd0427ad71bb","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_8436dfbed059903f8d31f578","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_bae266329353efd29f0807dc","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_e26f5b9e86e9184a438238f3","labels":{"object_selection":"BYD"}}
+{"id":"sda_ae09a39a5230dad6527c1a55","labels":{"object_selection":"Xingrui"}}
+{"id":"sda_f66119c8a48b0429661d5389","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_fbccfca2d7192a35b7e7a8ba","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_8dffd3b3637499fe28911d75","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_90217fdf5dc3860b3212d649","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_2efe9272b135dd0c144aae5a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4b9593abad96074345995cc3","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_7ad0d1689bf32f433eafc32e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_d9535a52b58c13a648eabdb1","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_d89d274cd68075bd20369cde","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_9f8af12a0995cf1437be980f","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_8cc1521d5da0acf1ed5583a6","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_a0cc85c975fe7e58734fe84e","labels":{"object_selection":"AITO M7"}}
+{"id":"sda_2eb71db39d889803d607185a","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_27af93efdf9632e4b6e229d3","labels":{"object_selection":"Changan Qiyuan Q06"}}
+{"id":"sda_b7fb570436ebb2f4a6db787f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_436082ab7cf8c77aaa0fea0f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9379d412ac88d9248c0bd9a5","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_77d97383c4768b18ed948227","labels":{"taxonomy_top_level":"New Car Teaser & Reveal","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_8090edf8b82a3a647dbb4c79","labels":{"taxonomy_top_level":"Stock Price & Capital"}}
+{"id":"sda_820e34258cfbd6b36841c34c","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_f978aa154974829908029736","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7f0fa6abfb5a7c5e10571ff3","labels":{"object_selection":"Galaxy M9"}}
+{"id":"sda_50fda6604644517697362ba0","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_55d4fb19f643168b52973e2a","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_cbf534cbc6a77bbfb071514e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_67991b5de8cfaf524e9e8e40","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_64d61bc0974aba1e466545b0","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_d0ffb31a239cdb0f3fe01e44","labels":{"taxonomy_quality":"Driver Assistance System"}}
+{"id":"sda_4e85179dffe4317f1bee51db","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_83d8620482a546a7e4f4587e","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_90d6d5d1d8b2f736a87a41f6","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_54dd456000a669c42e16f98b","labels":{"object_selection":"Galaxy M7"}}
+{"id":"sda_081e41ce8478ba74def61ed7","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_6dc474a234dd50d801a082a7","labels":{"object_selection":"MONA L03"}}
+{"id":"sda_cdd1defee111a0c1eee16fba","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_3a871443374b37b1175b0863","labels":{"object_selection":"Haval H9","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_3f3f937f5b43b503ac0499de","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_05e0d4daf204c11932cb2e0c","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_6c6b45521bb1c73a46aa4851","labels":{"object_selection":"AITO M9"}}
+{"id":"sda_ebe553596c9c0491d840512e","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_8f9abeabfef5464814cd9d8f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_1e664822c55d736499823c46","labels":{"object_selection":"Fengyun A9L"}}
+{"id":"sda_2f82a02898f6e53e4a95b549","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4432c69ebb6b45008f157353","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_22e37d8c07232dacf3bc1a43","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_e799ff1acd2e471f74a100a7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_10307f074cce41fb9517c5a4","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_5c57e4e5495c5e7687c3320d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_70d931d977ce931a9265126d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8faea0e6f8fd7a27c9370b30","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_82482afd12374712002b41d9","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_9356a65296fdd0a071170dc9","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_105eb077d663a98921a35cd7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_550975d856158921da0e8d70","labels":{"object_selection":"Maextro S9"}}
+{"id":"sda_782f6c4fa9e81c16ea43e28e","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_cd5e1f4e994f7661f8403c36","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_2b8ad83d583943ad2c9d5127","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_22628b056ae15edeef7ab593","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7765edd6f05388284331806f","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_c3c8824c0335a6bae61c048b","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_7c5c1ea67ec8784bb39a0647","labels":{"object_selection":"Li Auto L6"}}
+{"id":"sda_fe61a5488b3a2fd8761529b9","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_943720acd8942708caa5134e","labels":{"taxonomy_top_level":"Stock Price & Capital"}}
+{"id":"sda_c9dbfc6b7134d744cfc9303f","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_53d43c8af12ba4a37afd4c5e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_99feaac4ca0388ebeb6f13c4","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_87c9ad3680fef7869b225557","labels":{"taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_cc6a503651aa354bf44dead8","labels":{"taxonomy_top_level":"Partner Updates","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2ce4145b7653ea7c820e6a00","labels":{"object_selection":"Lynk & Co 06"}}
+{"id":"sda_a635feca932110d891054a95","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_eeec9e1c70abadb9a05534a0","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4a4cdab4daaca9253ed44767","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_c5c916abebb0de9a1f260abc","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_6faba655066308a677d5fc95","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_e18ba54e2ac29f92419aa973","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_41d395f33367e91cbfa8e2a7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_4ecd7e1ac8d16106dce8457c","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_a1f88668c1303f586123deea","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_5ffd307a5ff96c0af9a81c27","labels":{"object_selection":"Haval Raptor Fuel"}}
+{"id":"sda_17fd63d2ceddb0aad1604d3f","labels":{"object_selection":"BYD"}}
+{"id":"sda_beddcd8cb256b07dc6f433e5","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_a0e6512334efd4c929055185","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_730dcd0671c5f80690364529","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_93ecb9fe6c18fa6df1f86bc3","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_858293028a021b788e8a49e1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_afe781c25a30eebda3a29460","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_65943d13acc24783835eb1af","labels":{"object_selection":"Arrizo 7"}}
+{"id":"sda_75ec9cd3e539384fbf85d64d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_88bcc6560788a71824c6f483","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Related social events"}}
+{"id":"sda_ea73843919946db9417bc8d1","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_d2a31d3b65c6a1f1e599ecfa","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_d3c6c9a69843d84e52f2b7be","labels":{"taxonomy_new_vehicle":"Other New Product Information"}}
+{"id":"sda_f4c0d730606bb1496992991d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_799ca7b4f265c1c13b2345b8","labels":{"object_selection":"BYD"}}
+{"id":"sda_dfefa27ad93aadc2f8db921d","labels":{"taxonomy_honors":"Brand Honors"}}
+{"id":"sda_84aa4d2b00ac6a7decbfd321","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_bfbe6167936456153c18ccb2","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_221e152561c084dfddbcfb70","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_77eb3690b7e9d6b11794a12a","labels":{"object_selection":"Lynk & Co 09"}}
+{"id":"sda_333215b2d5193f7a3dc42a53","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_baac88f0bcb68c2b28501c1c","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_77e0a60d4195f7357c4de39d","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_d428a86ec5363a4e3a07f60e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7a0d26535620a30a62d097e9","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_d457eecfa6b3bd37f4667651","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_368f4ba25b7fe0e57ccedc57","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_3db5f232f8885e85fd48ac55","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_05fd4f7edaad850b7be734d1","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_cdf9914aea19e969ae81631f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9812410d514339ecab9a031c","labels":{"object_selection":"Haval H6L"}}
+{"id":"sda_245a6d351a055eefb5521368","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_36642df14f9998893aa2adb7","labels":{"taxonomy_new_vehicle":"Other New Product Information"}}
+{"id":"sda_383e30efee3e28807dfde98e","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_7e8a5df1731197a9036337be","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2cbca5949826958fd9f97823","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_798d6c1d4a5fc61c92776a06","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_5d648bdd315d300180e5a644","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_d1e72719d10975ab6f497328","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_1438043617d3846de128d417","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e49c781fca60d5f48a40b2a1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_89932cfd385b36f688c4a116","labels":{"object_selection":"Zeekr 7X"}}
+{"id":"sda_06cd1ebc36c12e56799ae04b","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_58c926545ad28df7121ead0c","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_b60ddba9087944b7011a3787","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_14260cab6d64fdf1f8b0dba3","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a5ced10b4f87c309932e334e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ecf32d2b540ea7065a95b0e5","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_97acfbd716026f1088202562","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_8abdda0bf90bd5158c775f07","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Other"}}
+{"id":"sda_e654ec6d8edd73c2c63d5f33","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_7a792fb8c6b3d143eb02ed58","labels":{"taxonomy_new_vehicle":"New model presale"}}
+{"id":"sda_2f6640e4b904d6d83681eddb","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_cacb572c56a3d883171642f1","labels":{"object_selection":"ORA Good Cat","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_a2c1546430d346097ad7caaa","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_ee56029104970cb590ba786e","labels":{"taxonomy_top_level":"New Car Teaser & Reveal","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_860dcd3a1d4e9bf2c540dfc9","labels":{"taxonomy_top_level":"Awards & Honors","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_c2e7f2631f78fdddc1f59c3f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_dd66f3fc765d0ff956087543","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_706dcb71325931210308c8df","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_6aba79f6ac28c1ae52e349b6","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_3de4a7a2d212018fe3476393","labels":{"taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_0ff1495eb36f3ac88002c5cc","labels":{"object_selection":"Changan Qiyuan"}}
+{"id":"sda_ea80590d46efbd709c12b0f1","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_43bf0c52ada55ffdf6a366c7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4b3abebdd85aa4aef037e44e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b2c7f1d4b1d725cc2490eca9","labels":{"taxonomy_new_vehicle":"New model presale"}}
+{"id":"sda_d38700095f00ab940c98c799","labels":{"taxonomy_technology":"Applied Technology"}}
+{"id":"sda_7d75f5df8fcc133eafcabfab","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a07f5df7ff2fb8444cac41b2","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6fe38c3cb3c85a14c680da1d","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_f5fde59e1ecc48e46b7fd68a","labels":{"object_selection":"MONA L05"}}
+{"id":"sda_c1bfc97a85be7b27e210cd02","labels":{"object_selection":"XPeng GX"}}
+{"id":"sda_91603af0a5efac4b43d6c8ff","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_5892c978d841654fb9ec6755","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_226f3d16de481c7b38ad7fc1","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_10ab97ae80ffe95348b8b430","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_1cff9049a773f7e7f26727a3","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_e37e0e3b879c2b80014316a3","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_7c4fb9dcf2f19137d61cca81","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f266fe0b155dde2802402672","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_ee7dfc168d343e46701a3c51","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_1f0ede851c7dfc8b905b31b4","labels":{"object_selection":"4th-Generation Emgrand"}}
+{"id":"sda_c90d794382e1fcc1a5be8f3f","labels":{"object_selection":"ORA 7","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_baa892fc151a85b733c8a851","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_21f54c1a54b42c6179c69572","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_36870472433121165a73ce2d","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_00eb752983f3c41f799548b1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4841e42329ab2ed0d8188dd9","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_749aa324a43f27b4de07866b","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4d40dd89547fd76d924d1074","labels":{"object_selection":"Galaxy M9"}}
+{"id":"sda_d0874ad37d0c75d5170d5204","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_7fb061ff74f5f41258abebc4","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_65f3ee49ac8db9e9720463eb","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_32789f0927732b0060d0d89d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_1c721c20181a81eead5b1a20","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_d808f7e767e147750f80860f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4b9dedab3715e0545a0e152d","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_6c0c49139037e13c9c025b62","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_1665f75048453ea61a3b9d37","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_48772a6c0cab71cfca42dfde","labels":{"object_selection":"Pengcheng N90 Max"}}
+{"id":"sda_ae5a0f94b8f02ddf754528aa","labels":{"object_selection":"AITO M7"}}
+{"id":"sda_f931e72913d9c85e48f3f388","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_d19a81cb853eaa0ed4dd5417","labels":{"object_selection":"NIO ES8"}}
+{"id":"sda_1403e01d03df0a71bffebbd3","labels":{"object_selection":"Arrizo 8"}}
+{"id":"sda_c4c5e6141d14a212c66b1248","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_9fa1096645c771178558e066","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0a2af058a37cffd642504a11","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_3d00d808e23b6043a245d0a3","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_647f720f3617d7694e42073c","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_be85ccad6640a7039f424924","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_44d12ea41a3bf4c8a970a1d3","labels":{"object_selection":"Yijing X9"}}
+{"id":"sda_dcc2410d0667651514178251","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_83af3ebe94d1de897bfb55b1","labels":{"taxonomy_technology":"Unapplied Technology"}}
+{"id":"sda_38313be09a8651c34d52fd55","labels":{"object_selection":"Leapmotor B10"}}
+{"id":"sda_9f6409a1bc3b752efe83b650","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_491cb8b25a26a5f559b219e7","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_395cae9c81970d6661ee5c2c","labels":{"object_selection":"Xingrui","sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_7ec92e72a68335dc4001720f","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_a1aaf9b86572f823a61d770d","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_2beb2abe41f4a95ca837f937","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2bc0734617dd9ebe9463542d","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_926e1636007de6034fa73b3f","labels":{"object_selection":"Haval Xiaolong MAX"}}
+{"id":"sda_db7160ede339645f0397a7ab","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4765221bfa247dce62b0754b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_ac5521023dfe2d59aa74140b","labels":{"object_selection":"Avatr 07L"}}
+{"id":"sda_d938cf4313c148c1586251f4","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product comparison"}}
+{"id":"sda_e963d6642c82452c9519aa54","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_45beac25de6563d9febdadc0","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product comparison"}}
+{"id":"sda_f3b3d26cc635e836d1580a14","labels":{"object_selection":"Fourth-Gen CS75PLUS"}}
+{"id":"sda_09574c73e3d49f5368981f2e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_baaafeb94c736d05146dec89","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_9c91969ca0538fd43fc868fa","labels":{"sentiment_four_way":"Irrelevant information","taxonomy_top_level":"Other"}}
+{"id":"sda_423e532bfcccd7e34eec9eac","labels":{"object_selection":"BYD"}}
+{"id":"sda_133c8bf14cd85b333aae1fa6","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_ddef6f70674f28a34e4ae122","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_ee621e0c8c541324ed071b2f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_38a193483d6da5a9511547c5","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_189eb61ee969f07d6248332a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8958502ab194af9dcf9c39c9","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_5d880bff27eee8ce6e30ef60","labels":{"object_selection":"XPeng G9"}}
+{"id":"sda_4359ee76704b47a0b97940a6","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b043ed55c41ae5a20892c44b","labels":{"object_selection":"Wingle 7"}}
+{"id":"sda_5b3a699b8b1dd11c1e91adc9","labels":{"object_selection":"MONA L05"}}
+{"id":"sda_35b232131987892fe25ac121","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Corporate Strategic Planning"}}
+{"id":"sda_919b1516aa69fb8f08e04dde","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_80c833d451735f4e276f18a9","labels":{"object_selection":"Arrizo 8"}}
+{"id":"sda_c40bfd2cee96d5e3983eff8d","labels":{"object_selection":"Geely ICON"}}
+{"id":"sda_ef4c5e6c2e4e84a532dcd832","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_f45ee6200ada4425284c35ca","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_d0743faa2e19961f6e059aa1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8f9b8be75cbf325f26878572","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ad9c0702c9ed2c2ef91d3f64","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_073d5eec3be6e164bffeec9b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Other"}}
+{"id":"sda_800621899e29746f897530d1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_edb07490cd13ed8cf0f3fba2","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9b646227d447e8b32da3b2fb","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_53fed81ff1aacaed89f64b55","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_546fc05e4cbc6c78349c971b","labels":{"object_selection":"Freelander 8"}}
+{"id":"sda_f198ef7333db0d2e5d017c60","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_509cf2bf95834e16d7035bae","labels":{"sentiment_four_way":"Irrelevant information","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_ed2683a1895092077e8de7aa","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_78cc0a57d8c30a6bccdb849e","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_7d7dd61f022a655710ef3db8","labels":{"object_selection":"Galaxy Starshine 8"}}
+{"id":"sda_850349a4fba8c602ce3564dc","labels":{"object_selection":"Arrizo 8"}}
+{"id":"sda_71ea7e7b5773d05086e1eac5","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_1b13b78fa934a70bc253f40c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ff9f59fa914b306d0118bde7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7f51dba685e5ded7353d6edf","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a7c0f934f15805e3db8fd6c4","labels":{"object_selection":"Fang Cheng Bao"}}
+{"id":"sda_360f227308f339afe0748b99","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_762e6b384f36a61715c8bd76","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ce10ac36827c7e8cb7ef9770","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_9209349bc1f538ab870fa8ef","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_cddf9d55b572c08b89e0e730","labels":{"object_selection":"Bao 5"}}
+{"id":"sda_124a33457787ee5549ab0107","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_5b4a45a31962fb6756f6e653","labels":{"object_selection":"Seal 05 DM-i"}}
+{"id":"sda_b5a6386bb011601098572b7c","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_5512526033a3cd7342761244","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_762af5db73d795d5341c4f73","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_ae89113d663c31f897ab5722","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_32c26d5851cd79e733483ae7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b059914a589f8787de586c80","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ab1fa8f1098f7b17899d328f","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_0899acb7063e6df7c24cccaf","labels":{"object_selection":"Voyah Free"}}
+{"id":"sda_ebcc6799691cd8ff0db4425e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_c865418d996811945be1c9e9","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_a727f206b025141c3034fc05","labels":{"taxonomy_top_level":"New Car Teaser & Reveal","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_262acdd177d616211be917ae","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f8045e2900713f65ecb27e98","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_c522a5f1a5dd79a6bb4e4ae6","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_366f88698fc78d78ddacda15","labels":{"taxonomy_campaign":"User operations/fan activities"}}
+{"id":"sda_f213f299fddb96d3fa16de61","labels":{"object_selection":"Changan Qiyuan A07"}}
+{"id":"sda_6bb6d9c55d965f06382b3bb6","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_d3371efe0fe5ee2350c10822","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_44f915852f29b9cf752ca2cb","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a4fbd2053561156405608d88","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_e5d5b97df240b0ac41024327","labels":{"object_selection":"Haval H5"}}
+{"id":"sda_707de6d76a2bbb3b275779d8","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_31df86f59a1b68793a5b1782","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_1e57f655041f6ec715e93fd0","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_767c0ddd60861cc29283d409","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_407a394cddfc290e7aa52671","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_703ba4d992569e35465d8f89","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_0b3ae8f67a81154a8842f1d4","labels":{"taxonomy_top_level":"New Car Teaser & Reveal","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b785eca9b810f9d194766f33","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6fb3687ac8f048c16cfcce32","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_d5f9bf0ef893505bcae660f2","labels":{"object_selection":"Xiaomi SU7"}}
+{"id":"sda_3e63dbf3ced19714041ac5ab","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_1341f3faf53c694e7cc35657","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_c035c8a53e3093a209664cf5","labels":{"object_selection":"Fang Cheng Bao"}}
+{"id":"sda_d934a976801dae6edaae28a9","labels":{"object_selection":"Dahan"}}
+{"id":"sda_a309b40c88ec97c130d19149","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_f3fa5090190fafcfac5b8f19","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ff3679c558044f9cccab1ad6","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_3ab1cc8137494f8dfa4fc7ce","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9828ead28440fc806e7b2e57","labels":{"sentiment_four_way":"Irrelevant information","taxonomy_top_level":"Other"}}
+{"id":"sda_a059a77a7f8e4dfadf1dbb6c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_28db0076f8a3681b58d38e2a","labels":{"object_selection":"Ti 7"}}
+{"id":"sda_e27289693214b85978f0219d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_5fd74720841105245ed983a6","labels":{"object_selection":"Voyah Taishan"}}
+{"id":"sda_0cec601e4030cae73a8411a9","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_708a215efb03c9b8b6aa3a6d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_331a6c91f7c2092d7e17a790","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_abd6773243ec7b6c8d4debdc","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7140549a375f233a01ee5c88","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_62e27289f0a82170cc5c2466","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_f1968ed4e0132cd67aafe5e3","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_493347a18fb1140ba77ad81c","labels":{"taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_2f3559144183b056c0d49eaf","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product comparison"}}
+{"id":"sda_d15ae3a779dfa55645e8eade","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2fe1a0bbcc7827783f58d251","labels":{"object_selection":"GWM Dargo HEV","sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_981d7427a47fda27d8ec71fa","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_1c9fb4276edd074e5885064f","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_1bd7762593ac141b939331a0","labels":{"object_selection":"Changan Kaicene V919"}}
+{"id":"sda_5e5fd8c8a5f0ffac2314d98a","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_1cdb80b3edc3d3f770358cef","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4b2e663cb6419fbf3b771b1d","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product comparison"}}
+{"id":"sda_065916fb99e3eba1a87bded4","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_eda41455c6ff30fdaffe6e13","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_93c524a26a73b64c0ed10ea5","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_cca3480fac72881ecbbb1a30","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_21342280e3c8ff2606815975","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_aff6380d99ff9de022338d24","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a45a3fc3397d9eafa858fed2","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_d7baadadfc5631f26ad645be","labels":{"object_selection":"Changan CS55"}}
+{"id":"sda_2c22d73c9112890c7cb88c6b","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_91c9c52bb28464b1b599d2cc","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ce76a672ec7fa5d81e140005","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_ac04e3ece774db900f16a812","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_46b5373f4de189aca19dceee","labels":{"object_selection":"Tiggo 9"}}
+{"id":"sda_98c8ada203358a31ab85b5e9","labels":{"object_selection":"Leapmotor B10"}}
+{"id":"sda_42f80a85528638449fc84a28","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_d54e437eac32fe3d64b99665","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ced34f4ff2fee90fc1cde027","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_20f3f930e83a66a7b7c04847","labels":{"object_selection":"BYD"}}
+{"id":"sda_183a71e0e6059aee1a865437","labels":{"object_selection":"AITO M7"}}
+{"id":"sda_b28bad65cf793165090d3cdc","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_9b3e03b7911490364aa80630","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7ddd02ac1a118ec164beaabd","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_926c9afd04e360593d4caf16","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_90dee10174d1f002140c6596","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_fcb523f0d386e23dda52263f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_29c7dbaa70a8a3149a8adcc7","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_8b439a4d730cde9d1e5fac02","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2e4c7ee93972651172ab1aa8","labels":{"object_selection":"NIO ES9"}}
+{"id":"sda_0d6b45b81ce2acf36a4f4393","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_fae34d96538cc858bcd30a8c","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_cc377cf4c967993f5da595d1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_771c82616ea15f027f986365","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_80671195968e3c17d532c8d0","labels":{"taxonomy_top_level":"Product Quality Evaluation","sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_18f7e7f6e75ad8f5578187e4","labels":{"taxonomy_top_level":"Technology R&D","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_d6c2cf57d64d56318189d265","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_2564fbb8535973a6435fa7c6","labels":{"object_selection":"Zeekr 8X"}}
+{"id":"sda_4008d9630960a0252e9b2ebf","labels":{"object_selection":"Yijing X9"}}
+{"id":"sda_e1d8ab4547191db53a1566e2","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_97f5d81ee592f6e0452b2168","labels":{"taxonomy_top_level":"Product Inquiry","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_527dc432f907e719770f1843","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_080b3e51532dfd592e545924","labels":{"object_selection":"Xiaomi SU9 LUX"}}
+{"id":"sda_7c3420c79390d193c2f05871","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_59997519c1da695692cb154f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e6dd7699a1c5835d3e093521","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_fca8facf22edf64c462262bf","labels":{"object_selection":"Jetour X70"}}
+{"id":"sda_aec4679aecb187b76d9253d2","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product comparison"}}
+{"id":"sda_345961dcc75d01ae2a3b007d","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_efde1ef599c1d1fcfe932148","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a30b26724910536fd68281e9","labels":{"object_selection":"Seal 07 DM-i"}}
+{"id":"sda_d004777d44766ca41e17d137","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4fe10b25b11cbf1949de5516","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_258d0ec8f77957efb82c0da5","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Corporate Strategic Partnership"}}
+{"id":"sda_18b2aed9540c0ec72b19b93e","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_6cf3455309dcd53bf4f3d637","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_d5ecc683bc717d2941073f2f","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_947d3245575e764b62335ae7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_40f96548769ce0ca2991250f","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_391d0c24fe56df7c14611780","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_96e00f67e5ee4b5a7f0fbeef","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_d76207e73bd9af8f65123bb0","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ba63b00ea438c909c6536500","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_bde8aef9d456b6edf4536de1","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_1288420df868fa346638f058","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2f8dc2d51ac73239be30f686","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_3d120aeac191e016fabedde6","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_83d23ae01dd337e51a4acb11","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_49f78e95c32f28c9c7fbcf70","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_352c6b11d0306dc46e5c1ba9","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_28bd6a2ab63f50c93087bdf9","labels":{"taxonomy_top_level":"Technology R&D"}}
+{"id":"sda_16de8685b437d47e6b28697a","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_635ff16fe6c40861ee23a5ad","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_33c793de3f105e551c793ac0","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_f5af2a2989eab35abcff3817","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_0689f329e040c9b67570a3f0","labels":{"object_selection":"Galaxy L6"}}
+{"id":"sda_7cd1a4e195da25aa61b3a928","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_d95c08b2a80cd1219279e7e3","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ba4a285866bd8b53608181f1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_4c4679aaae51538e5e165dce","labels":{"object_selection":"GWM H10","sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_ab9f0e6bb93ef51a49cf7af9","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_86667f04bcb28665d176170a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_0b4158dfd66388fe697dc704","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_1e8456036ea0ad9402c8bcbc","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_1003783a576d2306efc63a86","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7c97257dea07ff167fd2c3a3","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_a22cda619574685e9ea4cd7e","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_980892dd2df39faea02f725f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_15b57b2ad5d6c7c2de6d772d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6aa1d73a554088fa796285b4","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0a8bb17b34642f82be946af8","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9dd31d5fc33141420604e520","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_eeaef14a3c3aff45a4dda7a2","labels":{"taxonomy_top_level":"Stock Price & Capital"}}
+{"id":"sda_45fc0ddf7c758d3310181188","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_94faeb4eb2ebe7f6cd83f718","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_67af879fa82454af01776e17","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_cbe3b05a345b7b79820c542f","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_413bf1a9450acab4cc9efd72","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_2f545ae413b12fbd2f47bdc6","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_9c79f96fad272d63902ebcbd","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_b93690322e9972fb0cc81984","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ca66fb06fa2c6641c5c86f69","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_7e4087c014c53121f5540c15","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a25cc8cd6f314b2ff55d88ea","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_5a6e71e1e74e2bf1f44099d0","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_31200cde13ec260b68d796c9","labels":{"sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_aea27d9456e286da6d04a281","labels":{"taxonomy_top_level":"Related social events","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_10ba10349e902b37b554abfa","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_50fec835ee584d33b74fbef6","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_1f3f6aced24e5d3ba67d190a","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_b9184ca646c7acf0a9c8d3fc","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_287e1c026627512dd6402291","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_411f44d9e2625a1408b40d87","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"Haval H6L"}}
+{"id":"sda_e5bb7efc17e79f8a8cd8d00c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e33c13b541456bd235b49e9f","labels":{"object_selection":"Tank 300","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_d8c788d9209aefce570e70c5","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Quality Evaluation"}}
+{"id":"sda_34a2c18490699b0bbf28a8e4","labels":{"taxonomy_service":"Service Attitude"}}
+{"id":"sda_ce6b026a59dd9c6b67f7dd9a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e4f9a1ce41c705363ef1593d","labels":{"object_selection":"Voyah Dreamer"}}
+{"id":"sda_2679f720d7c6e0ada0312e48","labels":{"object_selection":"BYD","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_ce51a30b3bd92a53a412f727","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_fdeae5c7ebc3de727a224761","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_15e0cd60e1920af225b678a5","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_b70a74a67459af9ce95c3662","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_fea6283b61913bace7050433","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_11548041f6a993bdb06aae97","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_32e93caf59b0bc2cd04452e1","labels":{"object_selection":"Yuan PLUS"}}
+{"id":"sda_0d32f87ab6e4a7cb418dc836","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product comparison"}}
+{"id":"sda_5467f5e0ef2d4f9b1054c19e","labels":{"object_selection":"Tiggo 3x"}}
+{"id":"sda_be5dfc13337bfca6553d5ebf","labels":{"taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_680842794a7532216d60ffe3","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_b8c9e14f3b36dab27f96ca1c","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_1ea4893f98f436b172ea8b25","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_1ad22b7987ef213d3b607b44","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f5ec0e3998ef871f1844b7fd","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b8d9a1ca2fb9e712e42ea410","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"General Product Information","object_selection":"Xingyue L"}}
+{"id":"sda_a670a95001b3fcbaec485767","labels":{"object_selection":"Jetour Auto"}}
+{"id":"sda_a898b3ebaf7898a97c321fd2","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_8b4887b9345f318908245857","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_6d2febb2fbcc972925d76aff","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e7fc586caa26f2a36f61c5fb","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_213ed136de2df85f828be003","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_27ade2625c760369cf94ea5d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6b3596c2239eadb05b7ba71b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Stock Price & Capital"}}
+{"id":"sda_835677ddd1d9f84aab8c5283","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_38729fd45f64b1c3c2934756","labels":{"object_selection":"Yijing X9"}}
+{"id":"sda_eb11268a0b9cf7ef1752159c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_633fc173bdc83d26ebec4c3b","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_8d9fd2a9f69f223637050a7e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_c58029410d3a35390c41a1dc","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_3784dfcdafa1f8467cffda3c","labels":{"taxonomy_top_level":"Product Planning"}}
+{"id":"sda_e0eacc04a8b74c9aff517ce4","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_5a58f47c0e2df36537a32e11","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_3521bbafcd3a08b25a300f76","labels":{"taxonomy_aftermarket":"Value Depreciation"}}
+{"id":"sda_2dc2eee0ca6a4c93a59ca3e2","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f8d045d565c0530ce918d564","labels":{"object_selection":"BYD Seagull"}}
+{"id":"sda_2a52017ae59b8c9c9ff59450","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_58ccc0fa208337e08b531135","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f654087acb5c572f751a8b7d","labels":{"object_selection":"Li Auto L8","taxonomy_top_level":"General Product Information","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e507627f6585f273d7e6316a","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_5187f34ee8582b71c04da1f1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_9b105e346983c74efaddf884","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_9f2e6068f2238eabf9de5951","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_5c2cc63d7f21cb164cfb516e","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","object_selection":"Yuan PLUS","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_a1171f6a8927ab7efaa2f8c1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ca86d03ed7dc8798b9f4726d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_5d86719d47469f9147156988","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Corporate Strategic Partnership"}}
+{"id":"sda_3899357b629a17561bc582e7","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_98d9a0c632bb93b0dab6d68e","labels":{"object_selection":"BYD"}}
+{"id":"sda_5820695f1cee57c0ac194207","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6903cf2ddeb24b2eaa496df3","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_aaecf5422966dc665b98cf99","labels":{"object_selection":"Qijing GT7"}}
+{"id":"sda_ed2619f26734b5d478fac0ed","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_f6db408a54a5411018406101","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_862dc9332a5416fbb71a585e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_c061b292380a5e4c3591df62","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_1a8cf544b9f8122d3074546a","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_c31bbe447f3bb21dc23b35d6","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ceb7ac481a2b38d57c8459fa","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_569d63c6d5fea27b3a4a1c99","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"GWM H10"}}
+{"id":"sda_8b3b0b2a4ca307239a02b010","labels":{"taxonomy_quality":"Driver Assistance System"}}
+{"id":"sda_a0bb297a2f991c0c3df69365","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_4dd66f3b59e9c15c1d09aafa","labels":{"taxonomy_top_level":"Product comparison","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7766a3b8a4aa8f27d2bbacfa","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_d966b0638bdbddc5271fa7fc","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_5cf586326f00fdf8e6566b83","labels":{"taxonomy_top_level":"Other","sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4782802d6a68570b6eccb38c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_983365faa474a86c0144c878","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_79e11f0a429f8a045d2a1198","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6e5c5190963241c8f05e4108","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_8cd17ba1536c04d65bd4556d","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_6842f6dfb88ab11b01c0d1f6","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_4b4202923340d6edfe531751","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_061cffcbe5bb327bb0ecc1e9","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_c8fb781d291d3f6c81adab43","labels":{"object_selection":"Changan UNI-V"}}
+{"id":"sda_5e5bd1732cc22241ea4e2ebf","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_483f0268134d3a8cea2d2ba1","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_7c82ca1751c9257d3487495f","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_1b234f7ff00e23aac5013ba7","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_5ddb2319d72a40f3a0698a72","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_e299756bea58d67e58ee9be6","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_b4c75e5f25b9a4b537585f0e","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_dfa11c044d91940b0a33acab","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_0aa0db5751887e2540da4e06","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_a7fd5f2c9c14b7dfb8fedeb2","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ecd002466daccfbf59770860","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_7e1cf3ea0ea3822a4cf3b0e5","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f199ee326384ea6a823e1ca0","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_10df98a9f00caa2d9091f12b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_e25b05f822e690589db03298","labels":{"taxonomy_top_level":"Corporate Strategic Planning","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ecad54f38373506896422382","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_6d55216c4fde107a588c4340","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_500ec7262dfe770bea40934a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7fb3b0f2109be44b5db20eed","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_868726ff9ca6593b9e2845e7","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_054e6339ff3ea1873f9daf11","labels":{"object_selection":"Fangcheng S"}}
+{"id":"sda_8bfd0c83a8dd8843b15a56f8","labels":{"sentiment_four_way":"Irrelevant information","taxonomy_top_level":"Other"}}
+{"id":"sda_3e02799f237b2e523b2fda0a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ec1aa069cd70a17098780af1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e237ba42503e812a1733bcfb","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_c5131969355c2332e0923808","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_ed82e7ddd55376d6629ad680","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Corporate Strategic Partnership"}}
+{"id":"sda_f97a8b429a2ec5169ed29174","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_6b652297aac362d7cc18d2c8","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_09cbb11d9ef77186b7faed8f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_2301dc45cf1904f1a6e7f348","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_ac59f937c993532f11586355","labels":{"taxonomy_new_vehicle":"Other New Product Information"}}
+{"id":"sda_388dbb1c65820955cbf7da6d","labels":{"object_selection":"Qin PLUS DM-i"}}
+{"id":"sda_0a72d8a8af79222f90520fbb","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_223a830c0a47b1149e7e8e4c","labels":{"object_selection":"Xingrui"}}
+{"id":"sda_de31a1b942dcfc45c5aa463d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a26db9f43f7fff0414772c92","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product Sales"}}
+{"id":"sda_fd8124934608fbfe4e6750d1","labels":{"taxonomy_honors":"Brand Honors"}}
+{"id":"sda_2a0d22335862971aad8adde2","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product comparison"}}
+{"id":"sda_9c5f58d08eceefb42dc8a9cf","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_58e34861c7e1068c7e247309","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_9b37d42d9535c91b617e1307","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_2b6ce9ecfc3dc1d95b29d751","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","object_selection":"Wingle 5"}}
+{"id":"sda_96493d63cc6e8d00a3a75a34","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2a7a5e24ddf02b2124a09855","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_18a15dbe11c64771f0e42ae1","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e697003ef653e6a1c225efe9","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_5f22da2350b21ff701c0b2b9","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_93bdd452b5b178277cbd96ba","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_531356a4d9ccb3bc14dd8dde","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_349f59eb667fa538097b7ac7","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_68ae092492855a33c38e5463","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_236222a57cf4907e2fcf8a22","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a484617f696b817ef1d39fef","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_aa44f34992660acb6978da52","labels":{"taxonomy_top_level":"Technology R&D"}}
+{"id":"sda_dcf77b93577b7c5b86306a2a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a0e88b5af7163f3042c766f4","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_88cf19c7b634d120aa59eb83","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_3ae4201a64d1e6d23fdc65f4","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Other"}}
+{"id":"sda_93a66e726c80a111770505a0","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_12593cf4d22f0619dfe17ae6","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_201fb9f5bafbf4baa61c99b0","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a24e9d6caf0dfb35ed5f879f","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_bc366698874dec796d397ba6","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_c32fd76ac77e122e40058412","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Other"}}
+{"id":"sda_a07324d12c40a4c464e54305","labels":{"taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_40923144b5c0659ad5423a0f","labels":{"taxonomy_top_level":"Corporate Strategic Partnership"}}
+{"id":"sda_d971c8ba7413714ac6daec4a","labels":{"sentiment_four_way":"Irrelevant information","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_8d5fb0e43540d4228d63d3af","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_76b7dc511e9ba56eece30884","labels":{"taxonomy_technology":"Applied Technology"}}
+{"id":"sda_270f8c29c5c2cdd327fa7326","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_32fd64015ef365ca69861e9c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_48227f82a6642f8030fae093","labels":{"taxonomy_quality":"Other Quality Evaluations"}}
+{"id":"sda_ef484d3ab1438902efca1685","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e211f4ed2edd1d274de9a327","labels":{"object_selection":"Xingyue L"}}
+{"id":"sda_46b23df7e0d49b2ce1e80f07","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_0df402f14cb03eeb40709bf1","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_0690da671bccf9bc1f65186f","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_a044ac3b798c9e301ff40148","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_0e8e5a7564c85cc88a7c0ea7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_94a54bdc687e10a2acb265e8","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_d2978bc0924f15b676eeaa08","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7eb83080b1b4bfe0b344191a","labels":{"object_selection":"Changan Eado"}}
+{"id":"sda_881cd1bd5b46e1d25b9ad879","labels":{"taxonomy_top_level":"Product comparison","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_e577669121b3bb53d3419475","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_160dc46a47149d833d5b6fc6","labels":{"object_selection":"Haval Dargo PLUS","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_7e263f44c43ef2a63101c974","labels":{"taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_d37cfaf5f381e4355716339f","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_732433fc24a4870ddced963e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_f4edcb7f64005823bef90bbc","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_015bc9639943258ba41df556","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_71e812c685186fe7c4fd001d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_fdb73e7a3d652499fc967774","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_f66544ab9e64e539ba142d32","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_4a1737fb79acffc3b91a55f7","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_2cdb367d50ebcde3401fe8f9","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_1b6b9e870c660a9160157312","labels":{"object_selection":"Xiaomi Auto"}}
+{"id":"sda_1ad012b45b5e7c72a9538e6a","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_4d15bfb9d28133c048bc241c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_8ee7afd988232d4ce55ee3b8","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_e569c3fba36266e37dcdf29d","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_bb5c92b6a6bc93db8210906d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_7678cdc075fff64ffa05847f","labels":{"object_selection":"Great Wall Pickup"}}
+{"id":"sda_2f4623247136eaa97fe4a842","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_9b4e52a05625717e28fbf33e","labels":{"taxonomy_top_level":"Product Quality Evaluation","sentiment_four_way":"Negative information about monitored entity"}}
+{"id":"sda_bfce7854a891fdff4f0fea17","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_c3bcaf64c7db8efea5b76c91","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_22ff4be16441dd74a936c644","labels":{"object_selection":"Haval H6"}}
+{"id":"sda_ee2057ca0cfbe5d62d5096fd","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_52f2a5e5d80a904591c56611","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_850c447c10f593bb7ec22e2e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_522c65f80866456f852c4382","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_88ae0d504b75e2dcdf038d2c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_916fb24b42962567ced66696","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7aaa9aa2a206e6778f833599","labels":{"taxonomy_top_level":"General Product Information","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_44b8bb094cf0fb0dedb95ef1","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_0a4614de4505422e73cfc156","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b61217f976062ca606030cf7","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_2e767e9fdbbebea4c23b8c96","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_ae80747af2fca80eaf1a0981","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_9d06f661f97e715535e4a24c","labels":{"object_selection":"XPeng G9L"}}
+{"id":"sda_e0a5badc86116cd7e9876242","labels":{"object_selection":"MONA L05"}}
+{"id":"sda_328a7c3ae32ac5c9a1fe5bec","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_61881b7d6cddd58fe011cc69","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Technology R&D"}}
+{"id":"sda_91234003be942b04d0cc5a70","labels":{"taxonomy_top_level":"New Car Teaser & Reveal","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_5830947f776f78adafc1d3f1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_88ec17c091d695af0e8538b6","labels":{"object_selection":"AITO M7"}}
+{"id":"sda_0fee1f1f8ce8b3c0874ae43e","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_2f38ebd8b661661828a865f3","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_0121b9a23ba3cc8d32ae092a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_662555ce50b9b8d27cdbf569","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_1888576584ce10262efc9afa","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f278b27843aa76656a3814b5","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_aac461c18d66f7c13623b577","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_a2de826dcf04b46dd2d33543","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_e22894a89af0c8c02ac54c3b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_87892ba6a573709b54c6d5dd","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_c42493e58b0be29e88905aca","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_6a2ed02d3f6127705d34c547","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_df217c456a71243a38251a31","labels":{"object_selection":"BYD"}}
+{"id":"sda_278fcf5d4f93aa2a6a9ceb2c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_09d04299f441406fa6318dca","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_aa4b30ce9a7b5ca21cc0ac8d","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_882eab36c4a22d97bacd20b0","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_a7672570c5ffc5d7b2e99017","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_af6a325e2fdadc302b78b06a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_c93481cd9c007d86d1009c9a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_6174e6e4135264470bf219e7","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_103d06dac84ba955fffce589","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_1836391e782c9188ff6951bd","labels":{"taxonomy_top_level":"General Product Information"}}
+{"id":"sda_6d2e790e051ce1808efc7495","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_01c6994bb5e4be43d1a5ba26","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_10e8158439701951fd408985","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_fe2baad17cc15374ac2d7363","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_405759648bf31a1515cb0301","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a7a9046089b1b164cd2a8179","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_187cd19e0ad0f9315f0a91ec","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a074915da03ba1875eeaf4ef","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_fde545e426b4c1a67fe7be20","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_84afb5d0794f512ad1f7af1a","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_ab89e1ab0d573413c96a90f8","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_acd301378f5c60ffd73bfac2","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_789d217c8994561a9561a196","labels":{"taxonomy_quality":"Electric Drive System (Battery, Motor, Electronic Control)"}}
+{"id":"sda_5af1fa5289eb0d76127cb3e0","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_ce67f23882304eca2b17a56a","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_a1ec916f92d132c9022a01f3","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_55d0048e728f91eeeae95f3a","labels":{"taxonomy_campaign":"User operations/fan activities"}}
+{"id":"sda_55370b30510b0c3616a34967","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_dba8fd60ba944f28be510d41","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_978aa53eb1c5530393d586c3","labels":{"taxonomy_quality":"Driver Assistance System"}}
+{"id":"sda_debf3a88671021ce20b7607f","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_21b973795a0b87883e9b9e02","labels":{"taxonomy_aftermarket":"Value Depreciation"}}
+{"id":"sda_9eb5692527d077cf56389a6e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_df74db86b6ea79543c86b279","labels":{"taxonomy_top_level":"Product Inquiry","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f0154f1a4e94408f24fb4f92","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_0d6ad4b2244e5083edf63cfd","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_9a20b533a17c423052155896","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_7aff41f0b62b18112b8b540d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_c2cc11634576ebd01fd92456","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_d7345866042aa194ea123507","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_06454094e2e265a87723b796","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_742e144466b830d35831f9cf","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_cd59c182a67fad44e71486f0","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_b05629889b17e7691a1d7a13","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_6c5107f5af2693c2485e4f01","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_3fa5ac6acaa06351a02b5248","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_3887f4bd112d14f02d812fee","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_fc0264a246fb645b34e34845","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_13a1913b0b28f5d6e39e0999","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_5e327a3c6bdd61e0237da487","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Key sub-brand updates"}}
+{"id":"sda_65434ce339210723967a8eb0","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_65271838eba0c83bd6b2572e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_7d7c979162016633787ef8b3","labels":{"object_selection":"Denza Z","taxonomy_top_level":"Awards & Honors","sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_b314521f01b2b6e1610c3966","labels":{"taxonomy_comparison":"Reviews & Comparisons"}}
+{"id":"sda_0fcb032edb5890191a0275f6","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_dca0989a41c4f30a0bcb7b6a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a5e091ab8e5d96b70215ee87","labels":{"sentiment_four_way":"Positive Information About Monitored Entity"}}
+{"id":"sda_67f59658782524847f0188d1","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_16257473497a989403d6af94","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_877fecc81809e7d2132dbf45","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_d9c32699f6c6c462bd519dff","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_36b7203c6e3c03b4f2dd9c58","labels":{"taxonomy_top_level":"Product Inquiry"}}
+{"id":"sda_c5555939ca6c9b0d656b14e1","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_b8aa9c5d9053993786376b01","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_f77e7fdd62ba75c91bf78e0b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_03c71f68fe0ff11068a0ec11","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_9fd615f305673d683a9af653","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_93ae3d5d11bb84f9957e8237","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_1ca9b7aa98747aff85131e59","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_361c55023e34692f096f330e","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_03b1883ed7d7e746c0a93d04","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_deb38958eacbace546a60897","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_78fc4c4b336e0b35ee0c4533","labels":{"object_selection":"Changan Qiyuan","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_f1a51750e09b91aa923d7942","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_162dd6934b8bd7f557cd1c18","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_0e2771a0e947b4678ca2afeb","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_db26d58d46018496237b513c","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_003295bbb043e18bff4ed305","labels":{"object_selection":"Stelato G9"}}
+{"id":"sda_681979f845fc3e698291df10","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_fa0919969b6239893b858ea6","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"General Product Information"}}
+{"id":"sda_c2c850a11d0c20d0650b6e3b","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_61b3b55b2ff1f7a8e51982ab","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_3aa603d295104142c407aa85","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_39a5ef0e1545d0d2d7385c1f","labels":{"taxonomy_top_level":"Product comparison"}}
+{"id":"sda_fdf037cc1ab172f56c2b3212","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_9a73385b0a94353b3fd7abe8","labels":{"object_selection":"Haval"}}
+{"id":"sda_3ca85b83667b72c2364da165","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_39237b729b51a14b5ccd96fb","labels":{"taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_32fd98f67b7c3dbe2c3d386b","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_bb5454ae3906cabff7974272","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_85a33dcc180f86455233252d","labels":{"taxonomy_top_level":"Aftermarket-Related","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_1d973d32bed7f09b69d19438","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_eae0050cec3f69f9209030b4","labels":{"object_selection":"NIO"}}
+{"id":"sda_f9ed68a8fa82af4186d7ccc0","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_fba66bd5335c38fe2aa35a3e","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_3172cc000661f45f66a45eee","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_fd88a4103e6f0e4577fadc19","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_0ae4a9a1f3e3123cae9d2a50","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ff1b3bf16f8ab19e0fc37d4f","labels":{"object_selection":"AITO"}}
+{"id":"sda_2f3cc9bb2a18fd28fb31ae27","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_1ce1d80d9697cb15533447f3","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_f26e61d38c2580bda6bebe91","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f1544987f6ff0750f898be7d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_5c49c1d2bd1562f4c267ebb9","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_ccc150d3bf3e31d091628a0d","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_94057aa740377366806c308a","labels":{"sentiment_four_way":"Positive Information About Monitored Entity","taxonomy_top_level":"Product comparison"}}
+{"id":"sda_fa6b3ed7f3a1b4f18f827e20","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_5656b443d6fb0b5ed3215dc9","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_104cb050b535f96dfdd0dc7f","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_1f4549afb28d667ea67cf201","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_74ee87805526beeec780986c","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_ed7f7b136502a463baa9e40e","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_9753fa343a0d8cad4395bc5d","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_bdd9d71dabcf39a14b9d1470","labels":{"object_selection":"XPeng G3"}}
+{"id":"sda_51144abbda30a6ea88a05d7e","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_fa117f76c474726b3d9d6cd8","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_87491363fa55a439d89b34f8","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_90db46fa32ab03cf1f779f2e","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_675e5b56d6221d31aa7bb403","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_f19e408e0e09a3b6403cc27f","labels":{"taxonomy_top_level":"New Car Teaser & Reveal","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2a2c309ef42424fa5d615de5","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_2e8b2b9641cfaadb40ee7b12","labels":{"taxonomy_top_level":"Product Promotion","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_64da0dee63675a4a32fbdbd0","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_32282ea0f18b3a0c83952cb9","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_cd40cf72549197ccf9bb0051","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a75c1b8508805e6e323e2587","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_9b752e02abfebda540295fe4","labels":{"taxonomy_top_level":"Other","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_aa844ccbf7688d772d03610d","labels":{"taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_52cf74d9282e2f2bf215751a","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_1ff87d130e016f2ea1bfa961","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a064face55b588e3298964ef","labels":{"object_selection":"Maextro"}}
+{"id":"sda_d020843346af10848cac64c2","labels":{"taxonomy_top_level":"Brand Campaign","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_cd28a30876d43b36f9b7d6c4","labels":{"taxonomy_top_level":"New Car Teaser & Reveal"}}
+{"id":"sda_73d6797f409a7498bdc3f027","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_ced68c7d42cab9fe30d7f2fe","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_2c5bc012eda9edcccc0cf331","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_cdb1b78bdd803ae0b874fb4b","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_46c85ec279713738ebfaea8d","labels":{"taxonomy_top_level":"Other"}}
+{"id":"sda_776bd033e6f431f36e1cc96a","labels":{"taxonomy_top_level":"Product comparison","sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_b34f01dcca26bdb818edab53","labels":{"object_selection":"Jetour Traveler"}}
+{"id":"sda_0e8d2e9337e678d1989a51cf","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_45d401880cc3ae698f2573a9","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_a36384c9a4e6d4e40d56be63","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_d37fda15e791a7749e606a63","labels":{"object_selection":"Haval H6L"}}
+{"id":"sda_6e265984d6f5c081e63ef6e1","labels":{"taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_f7530fd8153c164857b4860f","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_247ed0f74d3dea3b70cff676","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_47a3cd5fcbb77093bbb40a97","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_6cb50099848b42cf10b1e58d","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_9259929d2fbbeb4d1dd64486","labels":{"taxonomy_campaign":"Corporate endorsement/collaboration"}}
+{"id":"sda_3db26d18e518f2ddc453ea6f","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_a40b35d55006e04ab3a2d331","labels":{"taxonomy_aftermarket":"Other Aftermarket Information"}}
+{"id":"sda_b061719367bc44bd4826aa66","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_cbf1e13a45bbb0bf1f83c634","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_b7546062dc15b6359c077cec","labels":{"object_selection":"Tang EV","sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Aftermarket-Related"}}
+{"id":"sda_9a7752daca81ac13a41804f7","labels":{"taxonomy_campaign":"Other Events"}}
+{"id":"sda_aecda8520d285253c14adfbd","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_0f232086184e55967b5eb983","labels":{"taxonomy_top_level":"Product comparison","sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_5e0ab57768797bbf5ca43a6f","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_26fd0b5d4d247c0158edbd24","labels":{"taxonomy_top_level":"Brand Campaign"}}
+{"id":"sda_ce123a79eb6a709425795d71","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_28ccfc4ea48da09df661a313","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity"}}
+{"id":"sda_e823af9b461d328fb5ea936e","labels":{"sentiment_four_way":"Irrelevant information"}}
+{"id":"sda_3d8cae081a178c05f7f2c83b","labels":{"sentiment_four_way":"Neutral Info on Monitored Entity","taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_e7147f43eb6775f8854a3ea2","labels":{"taxonomy_top_level":"Product Promotion"}}
+{"id":"sda_06b5256db892cfac642a2f6f","labels":{"object_selection":"Lynk & Co 03"}}

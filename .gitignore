@@ -1,0 +1,9 @@
+.venv/
+.runtime*/
+benchmark-data/
+__pycache__/
+*.pyc
+predictions*.jsonl
+predictions*.run.json
+scores.json
+published-4b-scores.json

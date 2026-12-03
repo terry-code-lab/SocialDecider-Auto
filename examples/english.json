@@ -1,0 +1,34 @@
+{
+  "state": {
+    "social_post": "Loved the Model Y's rear-seat space on my test drive, but the dealer still hasn't called me back about delivery."
+  },
+  "questions": {
+    "sentiment": {
+      "type": "choice",
+      "instructions": "Assess sentiment toward the Model Y and dealer service together. Choose mixed when praise and criticism coexist without a dominant stance.",
+      "criteria": {
+        "positive": "Praise dominates.",
+        "negative": "Criticism dominates.",
+        "mixed": "Both praise and criticism, neither dominates.",
+        "unrelated": "No relevant discussion."
+      }
+    },
+    "relevant": {
+      "type": "noul",
+      "instructions": "Does this post discuss the Tesla Model Y or associated dealer service?",
+      "criteria": {
+        "true": "Discusses the target vehicle or its dealer service.",
+        "false": "Neither is discussed."
+      }
+    },
+    "urgency": {
+      "type": "score",
+      "instructions": "How urgently should the dealership follow up? Assess the post, not the writer.",
+      "criteria": [
+        "Routine: no outstanding service issue.",
+        "Soon: unanswered service or delivery query.",
+        "Immediate: explicit safety emergency or imminent harm."
+      ]
+    }
+  }
+}

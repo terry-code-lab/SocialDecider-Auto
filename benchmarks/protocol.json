@@ -1,0 +1,116 @@
+{
+  "cases": 1489,
+  "decisions": 1817,
+  "requests": 3306,
+  "inference": {
+    "runtime": "vLLM0.34.0 release overlay",
+    "dtype": "bfloat16",
+    "max_model_len": 16384,
+    "max_num_seqs": 1,
+    "http_concurrency": 4,
+    "seed": 3407,
+    "truncation": false,
+    "gold_free": true,
+    "retry_policy": "No retry of model/HTTP failures; crash resume only missing UID. Failures count incorrect."
+  },
+  "inclusion": "All 1489 English cases, including 629 review-flagged translations, explicitly authorized by user; no filtering or relabeling.",
+  "views": "Original full requests and actual single-question inference, independently reported; single predictions regrouped by original case for exact match.",
+  "metrics": "Decision accuracy, case exact, canonical-option schema F1, per-task accuracy/F1; compare cached Chinese predictions on identical case IDs.",
+  "excluded_models": [
+    "laya-multilingual"
+  ],
+  "external_models": {
+    "clef-flash": "Cloudflare/clef-flash",
+    "d1-2B": "LiquidAI/d1-2B",
+    "d1-3B": "LiquidAI/d1-3B",
+    "LemonDecider": "inclusionAI/LemonDecider",
+    "kev-4b": "jaredpalmer/kev-4b",
+    "d3-lite": "vllm-sr/d3-lite",
+    "d3-nano": "vllm-sr/d3-nano",
+    "d3-flash": "vllm-sr/d3-flash",
+    "d3-mini": "vllm-sr/d3-mini",
+    "Qwen3.8-27B": "Qwen3.8-27B"
+  },
+  "models": {
+    "0.8B": {
+      "repo_id": "terry-ai/SocialDecider-Auto-0.8B-v1.0",
+      "revision": "3ec552b4b067042b7e7dd6a9cbd8336c38c623d1",
+      "verified_artifact_hashes": {
+        "compat/COPYING-unsloth": "4c5cff5c6011f8773f358bd083148fec38aa55b58d553c06e3e22f9fadd64403",
+        "compat/LICENSE-clef": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+        "compat/LICENSE-unsloth": "40e0b458a68b557560def38b106a1a0da1aac57685536dcb882f1c78c647e4d3",
+        "compat/entrypoints/openai/decisions/question_types.py": "b3ab14b26ecd0fcf2331419e5714d133e6402aac8cf81107e3a8aecfce719070",
+        "compat/entrypoints/openai/decisions/strategies.py": "8da9b0569eebd4e1c6d646ea161f79b4cd22401e135646b22394780843450baa",
+        "compat/manifest.json": "47a977e7061d71966315f259e3ace5b727fe351567736a543afa34355ded9ade",
+        "compat/model_executor/models/automotive_reference_head.py": "69ab61c8e543f35dcfbdaadde8e3867c279f2626f0eea293c255d4a29dcf34d0",
+        "compat/model_executor/models/automotive_reference_schema.py": "0e304cf7c6500e8bb59bef7e2afd2c6373f82596dfb3b57d1aa93c175e2dc3a3",
+        "compat/model_executor/models/clef_flash.py": "c93c500b55929971b453aaf3fc5bb420cfe598aacd48cbf6704146ab69aba9c7",
+        "compat/model_executor/models/clef_joint_schema.py": "24f5c319acfb669ab3ffb3295013b79b8478268168bba69f5718a445cd650c1d",
+        "compat/tokenizers/registry.py": "9c3e3dd6e3817508c8cfe5b2a9784d253f3cea84ef618d41837a1054acdab709",
+        "config.json": "d7e7fae208c98b45b25966ab6b8e1c633286782241f35c7b30aff7c45455e73e",
+        "joint_head.safetensors": "194ddddf9ecf590f47c3e8f9024549ec866c7a5ec45edb884618a6384219995c",
+        "joint_head_config.json": "99f65ef462b1c92d9304ad1acecbbab93506efc0ba8227c46582b4264d27aa30",
+        "model.safetensors": "aa46f7b66bbbb3e5460f58260959d3e95855040ac8f0c8a639e3af2eeb82170b",
+        "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+        "tokenizer_config.json": "b12d4c88435c8c2c875fcd35feef4d9705eaa6e6427ce33f8bda342a480aded5",
+        "unsloth_decision_config.json": "b83da73527929706736af408fb65a8f578639cb17c254cdaa9511ca7943a3304"
+      }
+    },
+    "2B": {
+      "repo_id": "terry-ai/SocialDecider-Auto-2B-v1.0",
+      "revision": "78f0d7abe8dd008fd82f2cf84fea5418ed39c00f",
+      "verified_artifact_hashes": {
+        "compat/COPYING-unsloth": "4c5cff5c6011f8773f358bd083148fec38aa55b58d553c06e3e22f9fadd64403",
+        "compat/LICENSE-clef": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+        "compat/LICENSE-unsloth": "40e0b458a68b557560def38b106a1a0da1aac57685536dcb882f1c78c647e4d3",
+        "compat/entrypoints/openai/decisions/question_types.py": "b3ab14b26ecd0fcf2331419e5714d133e6402aac8cf81107e3a8aecfce719070",
+        "compat/entrypoints/openai/decisions/strategies.py": "8da9b0569eebd4e1c6d646ea161f79b4cd22401e135646b22394780843450baa",
+        "compat/manifest.json": "47a977e7061d71966315f259e3ace5b727fe351567736a543afa34355ded9ade",
+        "compat/model_executor/models/automotive_reference_head.py": "69ab61c8e543f35dcfbdaadde8e3867c279f2626f0eea293c255d4a29dcf34d0",
+        "compat/model_executor/models/automotive_reference_schema.py": "0e304cf7c6500e8bb59bef7e2afd2c6373f82596dfb3b57d1aa93c175e2dc3a3",
+        "compat/model_executor/models/clef_flash.py": "c93c500b55929971b453aaf3fc5bb420cfe598aacd48cbf6704146ab69aba9c7",
+        "compat/model_executor/models/clef_joint_schema.py": "24f5c319acfb669ab3ffb3295013b79b8478268168bba69f5718a445cd650c1d",
+        "compat/tokenizers/registry.py": "9c3e3dd6e3817508c8cfe5b2a9784d253f3cea84ef618d41837a1054acdab709",
+        "config.json": "c8fa5ae8e6aab2c11f32fceb89dcf69d1bd15abd49f72689ad63ae4db0e0ba1c",
+        "joint_head.safetensors": "077c2c9c915a9f074970fafb8868a6b39f7014200816bee77bd77a1a22b1c2ac",
+        "joint_head_config.json": "9ec32207deca79a5ec809cb8306c8222d435163da3800e6fdb42e8789a69b8f8",
+        "model.safetensors": "262bc68b97052172ab09a0e679dbea343d897ff6268798148bf9089bdf7dd147",
+        "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+        "tokenizer_config.json": "b12d4c88435c8c2c875fcd35feef4d9705eaa6e6427ce33f8bda342a480aded5",
+        "unsloth_decision_config.json": "c91e29592df2ccabbd3b56e76799a40751543a93259ca09a2e4a0d72f4c43b31"
+      }
+    },
+    "4B": {
+      "repo_id": "terry-ai/SocialDecider-Auto-4B-v1.0",
+      "revision": "bde62283d4855b9bf99fbf086a1d173c4bc47f64",
+      "verified_artifact_hashes": {
+        "compat/COPYING-unsloth": "4c5cff5c6011f8773f358bd083148fec38aa55b58d553c06e3e22f9fadd64403",
+        "compat/LICENSE-clef": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+        "compat/LICENSE-unsloth": "40e0b458a68b557560def38b106a1a0da1aac57685536dcb882f1c78c647e4d3",
+        "compat/entrypoints/openai/decisions/question_types.py": "b3ab14b26ecd0fcf2331419e5714d133e6402aac8cf81107e3a8aecfce719070",
+        "compat/entrypoints/openai/decisions/strategies.py": "8da9b0569eebd4e1c6d646ea161f79b4cd22401e135646b22394780843450baa",
+        "compat/manifest.json": "47a977e7061d71966315f259e3ace5b727fe351567736a543afa34355ded9ade",
+        "compat/model_executor/models/automotive_reference_head.py": "69ab61c8e543f35dcfbdaadde8e3867c279f2626f0eea293c255d4a29dcf34d0",
+        "compat/model_executor/models/automotive_reference_schema.py": "0e304cf7c6500e8bb59bef7e2afd2c6373f82596dfb3b57d1aa93c175e2dc3a3",
+        "compat/model_executor/models/clef_flash.py": "c93c500b55929971b453aaf3fc5bb420cfe598aacd48cbf6704146ab69aba9c7",
+        "compat/model_executor/models/clef_joint_schema.py": "24f5c319acfb669ab3ffb3295013b79b8478268168bba69f5718a445cd650c1d",
+        "compat/tokenizers/registry.py": "9c3e3dd6e3817508c8cfe5b2a9784d253f3cea84ef618d41837a1054acdab709",
+        "config.json": "e324ab04dcd3b29d16ee8a21bb6a38334e80a99a63287798630859f7cd3ab792",
+        "joint_head.safetensors": "e1069571f2de96889e95858e177c1e708b66521137903dec84e6c4b97afb3841",
+        "joint_head_config.json": "3c1cb6eddb587c0f72ff9c8360025164769512779c995ebd13ea2cac35a01cd2",
+        "model.safetensors": "63b7ceea72abf36a88799aff07e5022713b2e118c5d95cc3040364794379f5de",
+        "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+        "tokenizer_config.json": "b12d4c88435c8c2c875fcd35feef4d9705eaa6e6427ce33f8bda342a480aded5",
+        "unsloth_decision_config.json": "8a7958f7ec8861e5e4a6bd5745c5799cb62c9ee1ca96d534af286b059d8e612f"
+      }
+    }
+  },
+  "dataset_sha256": {
+    "test.jsonl": "7ffd1cf469233030457fa712055cf03a40bdcba40ee87f55b2caf5e4e29f18b4",
+    "test.parquet": "41ff55884ed7178f1b0da7698f484d6c31fa2d9c158638dc2e417ef9b9cd74d0",
+    "eligible.jsonl": "f38cebdc5d7fe4ecc343024dbc910b780a1143bb39c7b067fcf29e9973006c77",
+    "eligible.parquet": "3046339409fbcd9ab5b77b3993c3e626f14099f42847108273cdc7843600f75a"
+  },
+  "evaluated_at": "2026-12-03",
+  "english_predictions": "predictions/*-en-{joint,single}.jsonl; labels only, no reference metadata or raw private server logs."
+}
