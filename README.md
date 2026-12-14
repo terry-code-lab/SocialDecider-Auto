@@ -12,6 +12,12 @@ Open-weight models for policy-conditioned automotive text decisions. Supply text
 
 Each language has 1,489 cases / 1,817 decisions. Combined results pool paired language versions. References are AI-adjudicated; English is translated Chinese social text, including 629 review-flagged cases. See the [13-model comparison and methods](docs/benchmark.md) for task scores, review sensitivity, baseline settings and limitations. These are not Jev Decision Index scores.
 
+## Technical report
+
+[**SocialDecider-Auto: Small Policy-Conditioned Models for Automotive Text Decisions** (PDF)](https://huggingface.co/terry-ai/SocialDecider-Auto-4B-v1.0/resolve/main/docs/SocialDecider-Auto-Technical-Report-v1.0.pdf) — Huan Wang, 2026.
+
+The report describes the training and workflow-repair recipe, separate Chinese and English benchmark results, native vLLM serving validation, and limitations.
+
 ## Serve a model
 
 Use a dedicated Python 3.12 environment, NVIDIA GPU/driver and a C/C++ compiler. The released integration was tested on A800 GPUs. It requires **vLLM 0.34.0 with the included compatibility overlay**; unpatched stock vLLM and other vLLM versions are not qualified.
