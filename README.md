@@ -14,7 +14,7 @@ Each language has 1,489 cases / 1,817 decisions. Combined results pool paired la
 
 ## Technical report
 
-[**SocialDecider-Auto: Small Policy-Conditioned Models for Automotive Text Decisions** (PDF)](https://huggingface.co/terry-ai/SocialDecider-Auto-4B-v1.0/resolve/main/docs/SocialDecider-Auto-Technical-Report-v1.0.pdf) — Huan Wang, 2026.
+[**SocialDecider-Auto: Small Policy-Conditioned Models for Automotive Text Decisions** (PDF)](https://huggingface.co/terry-ai/SocialDecider-Auto-4B-v1.0/resolve/main/docs/SocialDecider-Auto-Technical-Report-v1.0.pdf)
 
 The report describes the training and workflow-repair recipe, separate Chinese and English benchmark results, native vLLM serving validation, and limitations.
 
